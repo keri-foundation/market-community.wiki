@@ -13,7 +13,7 @@ This setup means two bi-weekly meetings in turn, so everyone will continue to ha
 - [KERI foundation design](https://hackmd.io/25gMXiwwSmqdVOwypSnMqw?view) (public) and updated after the August 8 meeting
 
 ## Presentation
-- [KERI foundation presentation Aug 15 2024](KERI-foundation-concerns-responses-v1.1.pdf) including presenter notes
+- [KERI foundation presentation Aug 15 2024](https://github.com/keri-foundation/market-community/blob/main/docs/KERI-foundation-concerns-responses-v1.1.pdf) including presenter notes
 
 ## Todo
 #### Invite people to the members' meeting next week. Topics:
