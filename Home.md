@@ -3,5 +3,5 @@ Welcome to KERI foundation Market and Community wiki!
 - The [calendar](Calendar-of-KERI-Foundation-market-community-meetings) of the Zoom meetings
 
 ## Meetings prep & minutes
-- [KERI foundation all members Meeting](Copy-of-KFAM-Meeting-Aug-8) of Aug 8 2024
+- [KERI foundation all members Meeting](Copy-of-KFAM-Meeting-Aug-8-2024) of Aug 8 2024
 - [KERI foundation Extra Meeting](KFMC-Meeting-Aug-15-2024) of Aug 15 2024
