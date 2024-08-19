@@ -9,7 +9,7 @@ We strive to align views on board composition and decision-making structure, wha
 ## Input
 
 - [KERI foundation design](https://hackmd.io/25gMXiwwSmqdVOwypSnMqw?view) (public) and updated after the last introductory meeting
-- [KERI foundation org and roles in phases](https://github.com/keri-foundation/market-community/blob/main/docs/KERI-foundation-organization-and-roles-phases-v03.pdf)
+- [KERI foundation org and roles in phases](https://github.com/keri-foundation/market-community/blob/main/docs/KERI-foundation-organization-and-roles-phases-v03.1.pdf)
 
 ## Presentation
 - [KERI foundation presentation Aug 8 2024](https://github.com/keri-foundation/market-community/blob/main/docs/KERI-foundation-org-v1.0.pdf)
