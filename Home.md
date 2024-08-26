@@ -8,4 +8,4 @@ Welcome to KERI foundation Market and Community wiki!
 - [KERI foundation all members Meeting](Copy-of-KFAM-meeting-Aug-22-2014) of Aug 22 2024
 
 ## Next up
-- [KERI foundation Market&Community Advisory Meeting](KFMCA-meeting-Aug-29-2014) of Aug 22 2024
+- [KERI foundation Market&Community Advisory Meeting](KFMCA-Meeting-Aug-29-2024) of Aug 22 2024
