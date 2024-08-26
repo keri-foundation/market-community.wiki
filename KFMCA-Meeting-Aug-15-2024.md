@@ -1,4 +1,4 @@
-This is the first of a recurring bi-weekly KERI Foundation Market & Community (KFMC) Meeting.
+This is the first of a recurring bi-weekly KERI Foundation Market & Community Advisory (KFMCA) Meeting.
 
 ## Agenda
 1. Unification attempt by answering last week's concerns (10 min)
