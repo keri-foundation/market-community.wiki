@@ -12,6 +12,9 @@ Topics:
 
 * usability - how bring wishes of the market into the 5Ws development?
 
+* security considerations
+- https://josvisser.substack.com/p/why-python-is-terrible from Georg's DICE 2024 recap
+
 * Ambassadors, Fundraisers: Market person to go raise additional funds: how are you going to help?
 
 * Widening the scope of the foundation beyond the 5Ws: start Phase 2 today
