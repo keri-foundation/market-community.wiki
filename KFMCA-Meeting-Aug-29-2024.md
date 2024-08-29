@@ -1,19 +1,19 @@
 Topics:
 
 * KIPS
- - https://github.com/WebOfTrust/cesr-ts/tree/development/adrs
- - https://github.com/bitcoin/bips
+   - https://github.com/WebOfTrust/cesr-ts/tree/development/adrs
+   - https://github.com/bitcoin/bips
 
 * engage application builders - technical / business combination
- - https://github.com/keri-foundation/market-community/discussions/2
+   - https://github.com/keri-foundation/market-community/discussions/2
 
 * dev-customer exchange - hackatons?
- - https://github.com/keri-foundation/market-community/discussions/2
+   - https://github.com/keri-foundation/market-community/discussions/2
 
 * usability - how bring wishes of the market into the 5Ws development?
 
 * security considerations
-- https://josvisser.substack.com/p/why-python-is-terrible from Georg's DICE 2024 recap
+  - https://josvisser.substack.com/p/why-python-is-terrible from Georg's DICE 2024 recap
 
 * Ambassadors, Fundraisers: Market person to go raise additional funds: how are you going to help?
 
