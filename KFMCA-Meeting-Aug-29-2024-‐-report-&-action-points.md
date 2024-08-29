@@ -11,6 +11,8 @@ Conclusion of the discussion: keep it simple, integrate business and market prop
 Also look at: 
   - https://xmpp.org/extensions/
 
+- [ ] Action point: Henk creates a lean and mean proposal that "has it all"
+
 * engage application builders - technical / business combination
 * dev-customer exchange - hackatons?
 Input:
@@ -23,6 +25,8 @@ Get to know: what's the interest, why use it? Attendees should be industry exper
 Verticals for businesses. Start a congress leaning on existing congresses: open-source, blockchain identity, eclipse, linux, etc
 IIW - Identity crowd, hook into the open source conferences.  
 Think of going somewhere instead of thinking they're going to visit you!
+
+- [ ] Action point: Henk; next version of the event handbook design with tips included
 
 * usability - how bring wishes of the market into the 5Ws development?
 Discussion:
@@ -40,7 +44,7 @@ Banks don't want Python, don't accept it. Security teams discard Python. How to 
 - A security audit of the code libraries of core reference implementation (KeriPy)
 - Informal one-on-ones and formal in a congress setup.
 
-What would the migration costs be from the reference implementation to MOJO or RUST?
+- [ ] Action point by volunteer?? : What would the migration costs be from the reference implementation to MOJO or RUST?
 
 * Intellectual Property Policy draft v0.7: https://hackmd.io/tNyxs_iZTRyYOnbkMpW2Dg . 
 Henk invited everyone to come up with comments. It'll be open for a month and then established.
