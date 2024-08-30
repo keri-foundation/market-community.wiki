@@ -19,14 +19,15 @@ Input:
    - https://github.com/keri-foundation/market-community/discussions/2
 
 Discussion:
-Congress is too big for KERI now. Henk: agreed, change order: 1. Hackatons 2. Business-specific events 3. Congres-like
+Congress is too big for KERI now. Henk: agreed, change order: 1. Hackatons 2. Business-specific events 3. Congres-like. DONE-> version 0.2
 Get to know: what's the interest, why use it? Attendees should be industry experts using KERI Suite to understand the nuances of their needs. They could become sponsors, too. There's market demand and we should know the details of this.
 
 Verticals for businesses. Start a congress leaning on existing congresses: open-source, blockchain identity, eclipse, linux, etc
-IIW - Identity crowd, hook into the open source conferences.  
+IIW - Identity crowd, hook into the open source conferences.
+
 Think of going somewhere instead of thinking they're going to visit you!
 
-- [ ] Action point: Henk; next version of the event handbook design with tips included
+- [ ] Action point: Henk; next version of the event handbook design with tips included DONE, version 0.2
 
 * usability - how bring wishes of the market into the 5Ws development?
 Discussion:
