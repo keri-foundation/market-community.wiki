@@ -1,3 +1,5 @@
+### BEWARE: From now the bi-weekly meetings are on Tuesdays 17hrs CET, 8 AM PT and 9 AM MT.
+
 Topics:
 
 * Action points [Aug 29](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Aug-29-2024-%E2%80%90-report-&-action-points) 
