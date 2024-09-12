@@ -27,7 +27,7 @@ IIW - Identity crowd, hook into the open source conferences.
 
 Think of going somewhere instead of thinking they're going to visit you!
 
-- [ ] Action point: Henk; next version of the event handbook design with tips included DONE, version 0.2
+- [X] Action point: Henk; next version of the event handbook design with tips included DONE, version 0.2: https://github.com/keri-foundation/wp-site/issues/13
 
 * usability - how bring wishes of the market into the 5Ws development?
 Discussion:
