@@ -27,7 +27,11 @@ You can't get the whole supply chain aligned to start signing everything from to
 
 Another example of an incremental approach is Daniel Hardman's X509 enhancement idea. { link? }
 
+  - [ ] Action: @henkvancann Find out where there's public info about Daniel's approach
+
 All present agreed that identifier security issues have now entered the boards of large, vulnerable organizations.
+
+  - [ ] Action: @henkvancann and @erwinoverstegen will integrate these contributions into the next version of the generic value proposition.
 
 * Value proposition specific to a certain industry
 
@@ -44,3 +48,5 @@ DECISION: It is definite when Ms. Judith Fleenor has her last say about the doc.
 * Bi-weekly alternating on Tuesday's 17 CET slot?! 
 
 DECISION: Yes, by unanimous votes -> Next [Tue Sept 24](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Sept-24-2024) 17hrs CET, 8 AM PT and 9 AM MT.
+
+  - [ ] Action: @henkvancann change the calendar invite.
