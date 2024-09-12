@@ -1,16 +1,45 @@
-Topics:
+Status report: initial report done
 
-* Organise event companionships: Where to go, where to start.
+Newcomers: We asked the notetaker/person present from the adrianoplegroup to introduce him/herself. But turned out to be non-responsive. Note that our participation guidelines [here](https://github.com/keri-foundation/wp-site/issues/11) say that we want persons in meetings, who can actively talk and participate in discussions.
+
+Topics (bullet points) and report below each bullet point:
+
+* Organise event companionships: Where to go, where to start
+
+Event handbook design with tips included DONE, version 0.2: https://github.com/keri-foundation/wp-site/issues/13. Not further discussed.
 
 * Ambassadors, Fundraisers: Market person to go and raise additional funds: how will you help?
 
+We skipped because we aimed at the possible contributors from the EU/CH group, of which none were present during the meeting.
+
 * Value proposition independent of industry
-  Value proposition specific to a certain industry
+
+Example: ![Valueprop general](https://github.com/user-attachments/assets/e0d3ccf8-d7be-446f-bb33-c13b75a2b00c). Characteristics we strive for:
+  - aimed at the executive committee of an organization, top-level management
+  - language for those who do not understand anything of our field
+  - getting the funders to say yes
+
+A generic value prop that Mr. Feairheller named is that many organizations are not allowed to respond to data requests if they don't know the source of the request. By signing everything and making it end-to-end verifiable, sharing data and data provenance can be brought back to a workable level.
+
+From his experience in Telecom, Mr. Warshaw, agree in favor of modulation to talk about this. Only an incremental approach will work; no rip and replace. 
+You can't get the whole supply chain aligned to start signing everything from today. Too hard to achieve. Having said this, there are fair amounts of funds already granted and mandated to fix broken solutions. e.g. the "possible spam" - "likely spam" in telecom has to attested by service providers, that can't be sure of the source. It's guess work. Here a focussed KERI implementation could do great work because it solves a real-life problem.
+
+Another example of an incremental approach is Daniel Hardman's X509 enhancement idea. { link? }
+
+All present agreed that identifier security issues have now entered the boards of large, vulnerable organizations.
+
+* Value proposition specific to a certain industry
+
+Mr. Eykholt suggested going through a few industry-specific value props in two weeks. We've put this on the agenda.
 
 * Widening the scope of the foundation beyond the 5Ws: start Phase 2 today
 
-* Intellectual Property Policy draft v0.8: https://hackmd.io/tNyxs_iZTRyYOnbkMpW2Dg collecting comments for another 2 weeks.
+  We skipped, because Phase2 has been important to the EU/CH group, of which none were present during the meeting.
 
-* Bi-weekly alternating on Tuesday's 17 CET slot?!
+* Intellectual Property Policy draft v0.8: https://hackmd.io/tNyxs_iZTRyYOnbkMpW2Dg 
 
-* ??
+DECISION: It is definite when Ms. Judith Fleenor has her last say about the doc. Expected next week.
+
+* Bi-weekly alternating on Tuesday's 17 CET slot?! 
+
+DECISION: Yes, by unanimous votes -> Next [Tue Sept 24](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Sept-24-2024) 17hrs CET, 8 AM PT and 9 AM MT.
