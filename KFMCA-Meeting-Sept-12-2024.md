@@ -8,4 +8,6 @@ Topics:
 
 * Intellectual Property Policy draft v0.8: https://hackmd.io/tNyxs_iZTRyYOnbkMpW2Dg collecting comments for another 2 weeks.
 
+* Bi-weekly alternating on Tuesday's 17 CET slot?!
+
 * ??
