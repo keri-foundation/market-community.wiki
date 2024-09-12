@@ -15,9 +15,10 @@ We skipped because we aimed at the possible contributors from the EU/CH group, o
 * Value proposition independent of industry
 
 Example: ![Valueprop general](https://github.com/user-attachments/assets/e0d3ccf8-d7be-446f-bb33-c13b75a2b00c). Characteristics we strive for:
-  - aimed at the executive committee of an organization, top-level management
+  - aimed at the executive committee of an organization, top-level management of the most interesting industries
   - language for those who do not understand anything of our field
   - getting the funders to say yes
+  - build relationship, no cold calling
 
 A generic value prop that Mr. Feairheller named is that many organizations are not allowed to respond to data requests if they don't know the source of the request. By signing everything and making it end-to-end verifiable, sharing data and data provenance can be brought back to a workable level.
 
