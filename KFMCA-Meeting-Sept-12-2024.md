@@ -21,8 +21,9 @@ Example: ![Valueprop general](https://github.com/user-attachments/assets/e0d3ccf
   - build relationship, no cold calling
 
 A generic value prop that Mr. Feairheller named is that many organizations are not allowed to respond to data requests if they don't know the source of the request. By signing everything and making it end-to-end verifiable, sharing data and data provenance can be brought back to a workable level.
-Feairheller: specifically healthKERI TAFKA (???) case signing source authentication.
-  - [ ] Action: @henkvancann Find out what TAFKA means.
+Feairheller: specifically healthKERI TEFCA case signing source authentication.
+
+  - [x] Action: @henkvancann Find out what TEFCA means -> https://www.healthit.gov/topic/interoperability/policy/trusted-exchange-framework-and-common-agreement-tefca#:~:text=Trusted%20Exchange%20Framework%20and%20Common%20Agreement%20(TEFCA)%20%7C%20HealthIT.gov
 
 From his experience in Telecom, Mr. Warshaw, agree in favor of modulation to talk about this. Only an incremental approach will work; no rip and replace. 
 You can't get the whole supply chain aligned to start signing everything from today. Too hard to achieve. Having said this, there are fair amounts of funds already granted and mandated to fix broken solutions. e.g. the "possible spam" - "likely spam" in telecom has to attested by service providers, that can't be sure of the source. It's guess work. Here a focussed KERI implementation could do great work because it solves a real-life problem.
