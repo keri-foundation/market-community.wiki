@@ -12,4 +12,5 @@ Topics:
 
 * Value proposition _specific to_ a certain industry
 
-* ??
+### Proposals for sectors
+Do you have specific proposals for sectors and want to provide them with examples for use cases? We will then work them out for the next session as a start/set-up for specific value propositions.
