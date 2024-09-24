@@ -56,4 +56,4 @@ DECISION: It is definite when Ms. Judith Fleenor has her last say about the doc.
 
 DECISION: Yes, by unanimous votes -> Next [Tue Sept 24](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Sept-24-2024) 17hrs CET, 8 AM PT and 9 AM MT.
 
-  - [ ] Action: @henkvancann change the calendar invite.
+  - [X] Action: @henkvancann change the calendar invite.
