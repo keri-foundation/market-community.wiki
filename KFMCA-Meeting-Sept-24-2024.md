@@ -21,7 +21,7 @@ Think of IIW or DICE and then 1 day or 1/2 day attached to this event.
 
 Ed Eykholt thinks that Cyber security events are more appropriate than Identity & Access Management events. He also thinks of industry verticals where there is unmet? pain. Could get a stand there?
  
-* Action: Ed Eykholt and Henk van Cann compare their approaches to the general value proposition around the KERI Suite. These are value propositions independent of an industry. 
+ - [ ] Action: Ed Eykholt and Henk van Cann compare their approaches to the general value proposition around the KERI Suite. These are value propositions independent of an industry. 
 
 * Value proposition independent of the industry - [last meeting worked out](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Sept-12-2024)
 
