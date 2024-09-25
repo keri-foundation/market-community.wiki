@@ -29,7 +29,7 @@ Ed Eykholt thinks that Cyber security events are more appropriate than Identity 
 
 ### Discuss Programming languages for the future: migration cost RUST versus MOJO
 Sam Smith: There are two main reasons to choose a certain programming language: a. features and b. performance. Python13 has an optional just-in-time compiler. In Python 14 this will not be optional anymore.
-You have various migration tools for Python. Numbers and MOJO, for example. The first one is focused on performance optimization. The second one is an AI assistant. Programming will be totally different in 5 years from now. You get MOJO for free, no extra migration costs.
+You have various migration tools for Python. Numba and MOJO, both JIT compilers, for example. The first one is focused on performance optimization. The second one is an AI assistant. Programming will be totally different in 5 years from now. You get MOJO for free, no extra migration costs.
 Through MOJO, all other languages besides Python will evaporate, according to Sam. It will be very performant but never as performant as RUST itself. There are tools like Trioxide that can port to/fro languages. It won't be much of a deal in the future.
   
 Randy Warsaw adds another reason: c. security. He mentions that European banks do not want to work with Python-based software. Randy argues that whatever logic is used (faulty or just) KERI has a problem being accepted by these parties.
