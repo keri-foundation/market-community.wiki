@@ -5,8 +5,13 @@ Topics:
 * Action points [Aug 29](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Aug-29-2024-%E2%80%90-report-&-action-points), still open:
  - KIPS; not urgent, not important
 
-* Action points [Sept 12](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Sept-12-2024), still open:
+* Action points [Sept 12](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Sept-12-2024)
 
+### Daniel Hardman's X509 enhancement idea
+
+Daniel responded to an e-mail of Henk: He has not yet written an article about it. He plans to do this. 
+
+Ed Eykholt mentioned that the metaphore "horsepower" for describing the strength of cars a century ago, might be too blunt to describe how X509 compares to KERI. Henk wants to wrap the new world (KERI) in a understandable coating for most people (X509). Ed thinks that Daniel wants to help bridge X509-based credentials with the help of LEI and vLEI validation.
 
 
 * Who wants to organize the first KERI-only satellite meeting attached to a bigger event somewhere?
