@@ -3,7 +3,7 @@
 Topics:
 
 * Action points [Aug 29](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Aug-29-2024-%E2%80%90-report-&-action-points), still open:
-
+ - KIPS; not urgent, not important
 
 * Action points [Sept 12](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Sept-12-2024), still open:
 
