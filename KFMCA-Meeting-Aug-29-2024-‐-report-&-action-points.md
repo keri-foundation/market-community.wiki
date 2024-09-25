@@ -45,7 +45,7 @@ Banks don't want Python, don't accept it. Security teams discard Python. How to 
 - A security audit of the code libraries of core reference implementation (KeriPy)
 - Informal one-on-ones and formal in a congress setup.
 
-- [ ] Action point by volunteer?? : What would the migration costs be from the reference implementation to MOJO or RUST?
+- [X] Action point by volunteer?? : What would the migration costs be from the reference implementation to MOJO or RUST?
 
 * Intellectual Property Policy draft v0.7: https://hackmd.io/tNyxs_iZTRyYOnbkMpW2Dg . 
 Henk invited everyone to come up with comments. It'll be open for a month and then established.
