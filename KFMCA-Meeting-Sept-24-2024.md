@@ -21,6 +21,29 @@ Topics:
 
 * Value proposition _specific to_ a certain industry
 
+### Discuss Programming languages for the future
+Sam Smith: There are two main reasons to choose a certain programming language: a. features and b. performance. Python13 has an optional just-in-time compiler. In Python 14 this will not be optional anymore.
+You have various migration tools for Python. Numbers and MOJO, for example. The first one is focused on performance optimization. The second one is an AI assistant. Programming will be totally different in 5 years from now. You get MOJO for free, no extra migration costs
+  
+Randy Warsaw adds another reason: c. security. He mentions that European banks do not want to work with Python-based software. Randy argues that whatever logic is used (faulty or just) KERI has a problem being accepted by these parties.
+
+Sam Smith responds to this by acknowledging this fact. It's FUD, according to Sam. If you're using cryptographic libraries, your security is not dependent on the programming language but instead on the security of the library itself.
+
+Sam is proponent of a Staged Migration Approach to get non-core features of KERI out of the core code. Think of ACDC, TEL, agent, contact module.
+
+The language discussion evolves into a discussion about the timing of migration to/fro another language.
+
+### Standardization & naming conventions.
+
+The HCF RUST implementation has its own naming convention in API and code. This is a missed chance. Instead of porting to another language as soon as the reference code (Python) is ready, they chose to go their own way too early, which is a waste of energy and it doesn't help KERI at all. It slows KERI down.
+
+Why do we report this? Because in the 5Ws, we need to prevent this in the future.
+Why are standardization and naming convention important?: much cleaner implementation in the future.
+How? -> Within the Web API effort we need to provide:
+
+- A. Staged Migration Approach
+- B. Naming conventions and further code standardization over programming languages
+
 ### Proposals for sectors
 Do you have specific proposals for sectors and want to provide them with examples for use cases? We will then work them out for the next <span class="kerific-match">session as a start/set-up for specific value propositions.
 
