@@ -12,7 +12,10 @@ Topics:
 * Who wants to organize the first KERI-only satellite meeting attached to a bigger event somewhere?
   - [ ] Action: Randy thinks of events in the Telecom sector that we could use to attach a KERI-specific subevent.
 
+Think of IIW or DICE and then 1 day or 1/2 day attached to this event.
 
+Ed Eykholt thinks that Cyber security events are more appropriate than Identity & Access Management events. He also thinks of industry verticals where there is unmet? pain. Could get a stand there?
+ 
 * Action: Ed Eykholt and Henk van Cann compare their approaches to the general value proposition around the KERI Suite. These are value propositions independent of an industry. 
 
 * Value proposition independent of the industry - [last meeting worked out](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Sept-12-2024)
@@ -35,7 +38,8 @@ The language discussion evolves into a discussion about the timing of migration 
 
 ### Standardization & naming conventions.
 
-The HCF RUST implementation has its own naming convention in API and code. This is a missed chance. Instead of porting to another language as soon as the reference code (Python) is ready, they chose to go their own way too early, which is a waste of energy and it doesn't help KERI at all. It slows KERI down.
+The HCF RUST implementation has its own naming convention in API and code. This is a missed chance. Instead of porting to another language as soon as the reference code (Python) is ready, they chose to go their own way too early, which is a waste of energy and it doesn't help KERI at all. It slows KERI down. Rip & Replace of reference code is generally not good for KERI.
+
 
 Why do we report this? Because in the 5Ws, we need to prevent this in the future.
 Why are standardization and naming convention important?: much cleaner implementation in the future.
