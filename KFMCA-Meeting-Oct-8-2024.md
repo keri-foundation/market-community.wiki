@@ -6,5 +6,7 @@ Topics:
 
 * Action points [Sept 24](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Sept-24-2024).
 
+## Agenda
 
+* Report Value proposition
 
