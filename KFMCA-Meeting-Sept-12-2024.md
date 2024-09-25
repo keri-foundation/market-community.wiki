@@ -34,11 +34,12 @@ Mr Overstegen: ⁠⁠Maybe we can “layer” pitches, e.g., level0: generic pub
 
 Another example of an incremental approach is Daniel Hardman's X509 enhancement idea. { link? }
 
-  - [ ] Action: @henkvancann Find out where there's public info about Daniel's approach
+  - [X] Action: @henkvancann Find out where there's public info about Daniel's approach
+See: https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Sept-24-2024#discuss-programming-languages-for-the-future-migration-cost-rust-versus-mojo
 
 All present agreed that identifier security issues have now entered the boards of large, vulnerable organizations.
 
-  - [ ] Action: @henkvancann and @erwinoverstegen will integrate these contributions into the next version of the generic value proposition.
+  - [X] Action: @henkvancann and @erwinoverstegen will integrate these contributions into the next version of the generic value proposition. Transfered to Oct 8 agenda point.
 
 * Value proposition specific to a certain industry
 
