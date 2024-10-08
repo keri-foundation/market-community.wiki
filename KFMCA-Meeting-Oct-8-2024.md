@@ -10,3 +10,8 @@ Topics:
 
 * Report Value proposition
 
+### Who & Why
+### Anekdotes
+### Carrot & Stick
+### Gamification
+https://dwarshuis.com/test/cylinder-lock-vue/
