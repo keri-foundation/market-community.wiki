@@ -8,10 +8,10 @@ Topics:
 
 ## Agenda
 
-* Report Value proposition
+### Report Value proposition
 
-### Who & Why
-### Anekdotes
-### Carrot & Stick
-### Gamification
+#### Who & Why
+#### Anekdotes
+#### Carrot & Stick
+#### Gamification
 https://dwarshuis.com/test/cylinder-lock-vue/
