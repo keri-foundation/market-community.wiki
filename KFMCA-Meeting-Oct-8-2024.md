@@ -15,3 +15,6 @@ Topics:
 #### Carrot & Stick
 #### Gamification
 https://dwarshuis.com/test/cylinder-lock-vue/
+
+https://hackmd.io/ssArxMrUQBK5ZIRJrw8MQg
+
