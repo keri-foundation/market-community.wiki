@@ -2,8 +2,8 @@
 
 Topics:
 
-* Action points [Sept 24](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Sept-24-2024).
-* Action points [Oct 8](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Oct-8-2024). Randy - vertical Telcom, Erwin & Henk: business specific
+* Action points [Sept 24](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Sept-24-2024).  Randy - vertical Telcom, Erwin & Henk: business specific.
+* Action points [Oct 8](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Oct-8-2024). Ed - list use cases, Kor - comment field
 
 ## Agenda
 
