@@ -18,5 +18,5 @@ https://dwarshuis.com/test/cylinder-lock-vue/
 
 https://hackmd.io/ssArxMrUQBK5ZIRJrw8MQg
 
-Action: @EdEykholt produces a list of generally relevant use cases
-Action: @KorDwarshuis consider a commenting option when offered an A/B choice
+- [ ] Action: @EdEykholt produces a list of generally relevant use cases
+- [ ] Action: @KorDwarshuis consider a commenting option when offered an A/B choice
