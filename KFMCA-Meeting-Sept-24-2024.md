@@ -23,7 +23,7 @@ Ed Eykholt thinks that Cyber security events are more appropriate than Identity 
 
 * Value proposition independent of the industry - [last meeting worked out](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Sept-12-2024)
 
- - [ ] Action: Ed Eykholt and Henk van Cann compare their approaches to the general value proposition around the KERI Suite. These are value propositions independent of an industry. 
+ - [X] Action: Ed Eykholt and Henk van Cann compare their approaches to the general value proposition around the KERI Suite. These are value propositions independent of an industry. 
 
 * Value proposition _specific to_ a certain industry
 
