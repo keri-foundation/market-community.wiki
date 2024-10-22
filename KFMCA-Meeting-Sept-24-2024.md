@@ -15,7 +15,9 @@ Ed Eykholt mentioned that the metaphore "horsepower" for describing the strength
 
 
 * Who wants to organize the first KERI-only satellite meeting attached to a bigger event somewhere?
-  - [ ] Action: Randy thinks of events in the Telecom sector that we could use to attach a KERI-specific subevent.
+  - [x] Action: Randy thinks of events in the Telecom sector that we could use to attach KERI-specific sub-meetings.
+        Mobile World Congress (you would sit on a panel first). Henk mentions leaning on to a bigger congress but organizing a meeting away from the venue (in a certain hotel) before, after, or in the evening (people are tired?)
+Erwin says first has to be clear which business processes you are going to solve specifically/uniquely with KERI. Henk mentions that this list of issues solvable is a way to attract people to a sub-meeting.
 
 Think of IIW or DICE and then 1 day or 1/2 day attached to this event.
 
