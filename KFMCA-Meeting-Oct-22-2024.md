@@ -36,14 +36,17 @@ Erwin: we have to go for the buy-in of the decision-makers that solve real busin
 ## Report General Use-cases KERI
 https://hackmd.io/iJ07XiI8QlGUR6AbFcit3Q Discussed the text and diagrams
 
-Ed: try to approach the diagrams as an org chart?
+Ed: try to approach the diagrams as an org chart.
+Sam: the process in use-case 3 is called identity assurance
 
 ### Tax considerations for community documentation
 Sam Smith presented EU, UK, and US tax considerations to accommodate donations from these countries to a US entity. Main take-away: a not-for-profit LLC is a better option to accept donations than 503c or cCorp to start with (swift and easy) and you can always convert into other forms later.
 Action: Henk&Sam: We will report this in more detail in two weeks.
 
-### Report Value Proposition Industry Verticals
-Henk presented the approach here and asked for feedback: 
+### Report Value Proposition Industry Verticals 
+
+Henk presented the approach here and asked for feedback: https://hackmd.io/ssArxMrUQBK5ZIRJrw8MQg#B-Industry-Engagement-and-Commitment
+
 Ed: Either dominate a niche market or go for high publicity / a great showcase (e.g. EBA pilot)
 Erwin: A high-level Wall Street Journal article. Randy: only if you have a success story to report where the utility and value for others can be shown. The KERI solution need not only be used but also adopted to have a convincing story.
 
