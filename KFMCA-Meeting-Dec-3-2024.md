@@ -1,6 +1,6 @@
 ### BEWARE: From now the bi-weekly meetings are on Tuesdays 17hrs CET, 8 AM PT and 9 AM MT.
 
-**NEXT MEETING  Dec 3 2024 due to Thanksgiving week (Nov 19 meeting canceled)**
+**Nov 19 meeting canceled due to Thanksgiving week**
 
 Zoom recording link: <to be pasted here>
 
