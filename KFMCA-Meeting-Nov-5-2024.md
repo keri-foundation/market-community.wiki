@@ -2,8 +2,7 @@
 
 **NEXT MEETING  Dec 3 2024 due to Thanksgiving week (Nov 19 meeting canceled)**
 
-Zoom recording link: <to be pasted here>
-https://www.dropbox.com/scl/fi/3q1ctx1nxfs9mjj47iwpx/video1020355766.mp4?rlkey=m8j0ii9nxb6fbn9ztr3bsh7sa&st=cwqbm7ey&dl=0
+Zoom recording link: https://www.dropbox.com/scl/fi/3q1ctx1nxfs9mjj47iwpx/video1020355766.mp4?rlkey=m8j0ii9nxb6fbn9ztr3bsh7sa&st=cwqbm7ey&dl=0
 
 
 Actions:
