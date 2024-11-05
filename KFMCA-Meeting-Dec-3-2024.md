@@ -2,9 +2,9 @@
 
 **Nov 19 meeting canceled due to Thanksgiving week**
 
-Zoom recording link: <to be pasted here>
+Zoom recording link: | to be pasted here | 
 
-Actions for last meeting:
+Actions from the last meeting:
 
 ## Agenda
 - [ ] [Nov 5 report](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Nov-5-2024)
