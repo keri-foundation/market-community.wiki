@@ -11,9 +11,14 @@ Actions from the last meeting:
 
 - [ ] https://hackmd.io/xJoF_0f3RHuawcxQO5I1lA KERI Foundation Code of Conduct
 
-- [ ] Participation guidelines
+Judith Fleenor
+
+One suggestion is to put a link to the reporting contacts and officers on the website, to make it easy for someone to find (once you have those links available.
+
+- [ ] https://hackmd.io/w0fvzFkWSb-J1Wv0A642Gg?view Participation guidelines
 
 Judith Fleenor
+
 Re Participation Guidelines some comments to consider:
 
 1.  In the Introduction it states .. “advancing Decentralized Identity Technologies.”  Is that specific enough?  I thought the foundation was specifically about the KERI version of Decentralized Technologies.    Might want to specify that more narrow focus more clearly.
