@@ -1,10 +1,10 @@
-##### The bi-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT. They alternate with the "Setup" Meeting: setting up the Foundation that is held the other Tuesdays at the same time.
+**The bi-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT. They alternate with the "Setup" Meeting: setting up the Foundation that is held the other Tuesdays at the same time.**
 
 Present: Henk van Cann   
 Zoom recording link: 
 
 
-[Report Dec 3](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Dec-3-2024)
+### [Report Dec 3](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Dec-3-2024)
 
 Actions from the last meeting: Business specialists interview KERI experts and use their own problems in their own language as a starting point, this interview results in convincing output to be used to "sell" KERI within the vertical.
 
