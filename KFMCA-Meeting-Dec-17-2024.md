@@ -21,5 +21,15 @@ Reporting contacts and officers:
 
 ## Agenda
 
-How do we tackle this?
+How do we tackle this? ->
 Michael Toppa (Education org id - vertical): users want us to make a compelling choice. A compelling choice is not always a safe choice?!
+Real-life problems:
+Education: https://pearson.jobs/scam-warning/
+
+Erwin's experience: KERI -> not knowing what it is about and not knowing how to apply it
+
+### 2025 Planning
+1. Basic Education - create | Ask Me Anything - 3 months
+2. Basic Education - execute on the basis of a step-by-step guided trajectory - 3 months
+3. Business Vertical Meetings in small groups (rest listening in) - 6 months
+
