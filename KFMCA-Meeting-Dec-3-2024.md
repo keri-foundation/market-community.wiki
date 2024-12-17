@@ -7,7 +7,7 @@ Zoom recording link: https://us02web.zoom.us/rec/share/3cuEctGbIr2Ec6r4-ZHQusRMs
 Passcode: +pk6TPpa
 
 Actions from the last meeting: done; the idea of Nov 5 here resonates in the group: when business specialists interview KERI experts and use their own problems in their own language as a starting point, this interview results in convincing output to be used to "sell" KERI within the vertical.
-- [ ] Action: @henkvancann will formulate how this could be done in a structural way (after a few test rounds we could share the questions with other verticals)
+- [x] Action POSTPONED: @henkvancann will formulate how this could be done in a structural way (after a few test rounds we could share the questions with other verticals)
 
 ## Agenda
 - [X] [Nov 5 report](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Nov-5-2024)
@@ -16,7 +16,7 @@ Actions from the last meeting: done; the idea of Nov 5 here resonates in the gro
 
 - [X] Contacting the 17 implementations to see whether we can work together to formulate the use cases specifically for business verticals. Yes, good idea.
 
-- [ ] Action: Henk - Start the exercise with healthKERI, Finema, GLEIF, do it in an open-ended bi-directional way, initially 30 minutes.
+- [x] Action: Henk - Start the exercise with healthKERI, Finema, GLEIF, do it in an open-ended bi-directional way, initially 30 minutes.
 
 Thanks to Judith Fleenor of ToIP for reviewing the following documents.
 
