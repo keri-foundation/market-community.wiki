@@ -1,6 +1,6 @@
 ### BEWARE: From now the bi-weekly meetings are on Tuesdays 17hrs CET, 8 AM PT and 9 AM MT.
 
-## Present: Phil Feairheller, Christopher Schneider, Kevin Griffin, Henk van Cann
+Present: Phil Feairheller, Christopher Schneider, Kevin Griffin, Henk van Cann
 
 Zoom recording link: https://us02web.zoom.us/rec/share/3cuEctGbIr2Ec6r4-ZHQusRMsw8aDDrcFYnyyNoPGAf1FJtAC-TJZyv9QiparaMg.eJp6FtY_1i7wbP9E
 
