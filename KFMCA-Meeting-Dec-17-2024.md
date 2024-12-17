@@ -44,21 +44,8 @@ Conversation 1: domain knowledge of problems
 Conversation 2: bringing in more technical issues when they get context from 1.
 Conversation 3: KERI ... (we don't mention it earlier)
 
-Michael: implications, risk/reward | how (techn. people), or the other way around
-Investors/executives first
+[Education discussion](https://github.com/keri-foundation/market-community/discussions/6)
 
-Problems in the field of Michael:
-1. Decentralised / Self sovereign identity 
-2. Usability (loss of value)
-
-- Loss of privacy
-- Schools -> The young people don't have credit histories
-
-Phil:
-Schools were the trust anchors, and root-of-trust GLEIF was the first to adopt KERI. The education field could look at this first adopter.
-- Finding a place where human communication is already happening is better than inventing a new one.
+[Next meeting Jan 7](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Jan-7-2025)
 
 
-Assistant buyer approach
-
-A trust anchor in a box.
