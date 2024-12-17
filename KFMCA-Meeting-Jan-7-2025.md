@@ -27,21 +27,6 @@ Relevant remarks to shape the set up
 - A trust anchor in a box: in a business, you think you need to tackle identifiers and trust with verifiable credentials, and then KERI can come in to shape the governance structure (issuance, holders, verifiers) to be able to trust those credentials.
 - Some actions can run in parallel
 
-Michael: implications, risk/reward | how (techn. people), or the other way around
-Investors/executives first
-
-Problems in the field of Michael:
-1. Decentralised / Self sovereign identity 
-2. Usability (loss of value)
-
-- Loss of privacy
-- Schools -> The young people don't have credit histories
-
-Phil:
-Schools were the trust anchors, and root-of-trust GLEIF was the first to adopt KERI. The education field could look at this first adopter.
-- Finding a place where human communication is already happening is better than inventing a new one.
-
-
 
 
 
