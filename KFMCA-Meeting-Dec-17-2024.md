@@ -2,7 +2,7 @@
 
 Present: Henk van Cann, Randy Warsaw, Ed Eykholt, Phil Feairheller, Michael Toppa
     
-Zoom recording link: 
+Zoom recording link: https://www.dropbox.com/scl/fi/4xr27pbf963bppw61d1wc/video1187528565.mp4?rlkey=neobgu9ow013dlx6xd3v390xq&st=c0g544s0&dl=0
 
 ### [Report Dec 3](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Dec-3-2024)
 
