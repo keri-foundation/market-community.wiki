@@ -8,15 +8,15 @@ Zoom recording link: https://www.dropbox.com/scl/fi/4xr27pbf963bppw61d1wc/video1
 
 Actions from the last meeting: Business specialists interview KERI experts and use their own problems in their own language as a starting point, this interview results in convincing output to be used to "sell" KERI within the vertical.
 
-- [ ] Action: @henkvancann will formulate how this could be done in a structural way (after a few test rounds we could share the questions with other verticals). Test rounds will be performed in parallel with the year planning below.
-- [ ] Action: Henk - Start the exercise with healthKERI, Finema, Education (Michael Toppa) GLEIF, do it in an open-ended bi-directional way, initially 30 minutes.
+- [X] Transferred + solved Jan 14 2025 - Action: @henkvancann will formulate how this could be done in a structural way (after a few test rounds we could share the questions with other verticals). Test rounds will be performed in parallel with the year planning below.
+- [X] Expanded Jan 14 2025 - Action: Henk - Start the exercise with healthKERI, Finema, Education (Michael Toppa) GLEIF, do it in an open-ended bi-directional way, initially 30 minutes.
 
 #### KERI Foundation Code of Conduct - Reporting contacts
 
 Reporting contacts and officers: 
 - ms. J. Koopman, e-mail jkoopman@keri.foundation 
 - mr. H. van Cann, e-mail hvancann@keri.foundation (co-founder KERI Foundation)
-- [ ] Action @kordwarshuis: [forwarder](https://github.com/keri-foundation/market-community/issues/5)
+- [X] Action @kordwarshuis: [forwarder](https://github.com/keri-foundation/market-community/issues/5)
 
 ## Agenda
 
