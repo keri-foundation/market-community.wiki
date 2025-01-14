@@ -2,7 +2,7 @@
 
 Present: Henk van Cann
     
-Zoom recording link: 
+Zoom recording link: NO RECORDING, Meeting lasted only 10 minutes.
 
 ### [Report Dec 17](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Dec-17-2024)
 
@@ -27,6 +27,6 @@ Relevant remarks to shape the set up
 - A trust anchor in a box: in a business, you think you need to tackle identifiers and trust with verifiable credentials, and then KERI can come in to shape the governance structure (issuance, holders, verifiers) to be able to trust those credentials.
 - Some actions can run in parallel
 
-
+Next meeting [Jan 28](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Jan-28-2025)
 
 
