@@ -1,6 +1,8 @@
 **The bi-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT. They alternate with the "Setup" Meeting: setting up the Foundation that is held the other Tuesdays at the same time.**
 
-Present: Henk van Cann, Sam Smith, Michael Toppa
+Present: Henk van Cann, ...
+
+### [Report Jan 14](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Jan-14-2025)
 
 Business specialists interview KERI experts and use their own problems in their own language as a starting point, this interview results in convincing output to be used to "sell" KERI within the vertical.
 
