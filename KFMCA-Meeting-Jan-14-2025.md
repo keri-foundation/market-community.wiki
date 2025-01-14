@@ -8,9 +8,9 @@ Zoom recording link: NO RECORDING, Meeting lasted only 10 minutes.
 
 Actions from the last meeting: Business specialists interview KERI experts and use their own problems in their own language as a starting point, this interview results in convincing output to be used to "sell" KERI within the vertical.
 
-- [ ] Action: @henkvancann will formulate how this could be done in a structural way (after a few test rounds we could share the questions with other verticals). Test rounds will be performed in parallel with the year planning below.
+- [X] Transferred Action: @henkvancann will formulate how this could be done in a structural way (after a few test rounds we could share the questions with other verticals). Test rounds will be performed in parallel with the year planning below.
 
-- [ ] Action: Henk - Start the exercise with healthKERI, Finema, Education (Michael Toppa) GLEIF, do it in an open-ended bi-directional way, initially 30 minutes.
+- [x] Expanded Action: Henk - Start the exercise with healthKERI, Finema, Education (Michael Toppa) GLEIF, do it in an open-ended bi-directional way, initially 30 minutes.
 
 ### 2025 Planning
 1. Basic Education - create | Ask Me Anything - 3 months
