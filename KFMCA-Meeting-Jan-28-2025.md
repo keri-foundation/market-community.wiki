@@ -19,6 +19,7 @@ Here are ten questions to ask identity technology purchasers to motivate them to
 10.	How would sponsoring KERI development enhance your reputation as a front-runner in decentralized identity innovation?
 
 Action: Henk 
- - [ ] Start the exercise with healthKERI
- - [ ] Finema, Education (Michael Toppa) - status: appointment proposed
+ - [ ] Start the exercise with healthKERI. asked for a reference
+ - [ ] Finema, Nuttawut Kongsuwan - status: asked for a reference
+ - [ ] Education (Michael Toppa) - status: appointment proposed
  - [ ] GLEIF, do it in an open-ended bi-directional way, initially 30 minutes.
