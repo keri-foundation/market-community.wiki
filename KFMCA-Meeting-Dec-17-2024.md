@@ -46,6 +46,6 @@ Conversation 3: KERI ... (we don't mention it earlier)
 
 [Education discussion](https://github.com/keri-foundation/market-community/discussions/6)
 
-[Next meeting Jan 7](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Jan-14-2025)
+[Next meeting Jan 14](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Jan-14-2025)
 
 
