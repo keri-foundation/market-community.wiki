@@ -24,4 +24,8 @@ Action: Henk
  - [ ] Start the exercise with healthKERI. asked for a reference
  - [ ] Finema, Nuttawut Kongsuwan - status: asked for a reference
  - [ ] Education (Michael Toppa) - status: appointment proposed
- - [ ] GLEIF, do it in an open-ended bi-directional way, initially 30 minutes.
+ - [ ] GLEIF, do it in an open-ended bi-directional way, initially 30 minutes
+
+### Agenda-items
+
+- [ ] Market & Community Lead - progress?
