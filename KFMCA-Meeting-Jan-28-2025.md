@@ -20,6 +20,14 @@ Here are ten questions to ask identity technology purchasers to motivate them to
 9.	What value do you see in collaborating with a global open-source community like the KERI Foundation? 
 10.	How would sponsoring KERI development enhance your reputation as a front-runner in decentralized identity innovation?
 
+KERI’s autonomic identity model **can benefit organizations** in several key ways:
+1.	Autonomy Over Federated Identity Management: KERI eliminates reliance on centralized third parties or intermediate infrastructure, empowering organizations to manage identities directly while reducing attack vectors and enhancing security.
+2.	Portability and Flexibility: Unlike traditional systems, KERI identifiers are not tied to any specific ledger or platform, making them fully portable, universally available, and adaptable to changing organizational needs.
+3.	Enhanced Security: KERI uses cryptographic self-certifying self-addressing identifiers and hash-chained Key Event Logs (KELs) to ensure secure, verifiable control over identifiers. This approach minimizes vulnerabilities and provides post-quantum secure key management through innovative techniques like pre-rotation.
+4.	Cost Efficiency: By being ledger-less and blockchain-agnostic, KERI reduces operational costs associated with maintaining centralized or blockchain-based systems while focussing on the paradigm shift needed and offering scalability for enterprise applications.
+5.	GDPR Compliance: KERI supports data privacy regulations as per design, allowing identifiers to be erased and truly forgotten when necessary.
+6.	Interoperability Across Ecosystems: The system ensures seamless integration across platforms, making it easier for organizations to operate in diverse environments without sacrificing control or spending resources on interoperability and on obsolete security of intermediate infrastructure.
+
 Action: Henk 
  - [ ] Start the exercise with healthKERI. asked for a reference
  - [ ] Finema, Nuttawut Kongsuwan - status: asked for a reference
