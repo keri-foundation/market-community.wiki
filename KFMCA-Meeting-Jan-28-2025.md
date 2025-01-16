@@ -20,6 +20,8 @@ Here are ten questions to ask identity technology purchasers to motivate them to
 9.	What value do you see in collaborating with a global open-source community like the KERI Foundation? 
 10.	How would sponsoring KERI development enhance your reputation as a front-runner in decentralized identity innovation?
 
+#### Benefits
+
 KERI’s autonomic identity model **can benefit organizations** in several key ways:
 1.	Autonomy Over Federated Identity Management: KERI eliminates reliance on centralized third parties or intermediate infrastructure, empowering organizations to manage identities directly while reducing attack vectors and enhancing security.
 2.	Portability and Flexibility: Unlike traditional systems, KERI identifiers are not tied to any specific ledger or platform, making them fully portable, universally available, and adaptable to changing organizational needs.
