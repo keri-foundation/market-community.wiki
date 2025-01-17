@@ -25,12 +25,11 @@ Present: Michael Toppa, Henk van Cann
 
 Traditional systems relying on blockchains face significant risks when private keys are lost, often resulting in irreversible loss of control over identifiers.
 KERI addresses this challenge by enabling key rotation without reliance on a ledger. New private keys can be securely introduced while maintaining control over the same identifier.
-This approach ensures resilience against key loss and enhances security through cryptographic innovations like pre-rotation and hash-chained Key Event Logs (KELs) [1][2][4].
+This approach ensures resilience against key loss and enhances security through cryptographic innovations like pre-rotation and hash-chained Key Event Logs (KELs).
 Unique Challenges for Specific Use Cases
 
 4. **Student Identity Management**: Competitors often require third-party root-of-trust providers that rely on credit score systems, which many students lack due to their age.
-KERI eliminates the need for such intermediaries by providing a direct, decentralized trust model [2][5].
-Participant Contributions
+KERI eliminates the need for such intermediaries by providing a direct, decentralized trust model.
 
 5. **Credentials for Qualified Student Identifier Issuer (QSII)**  
    - **Location-related credentials**  
