@@ -40,15 +40,31 @@ Present: Michael Toppa, Henk van Cann
      B. Join the Implementers’ Call and KERI Suite Specification Call held every Tuesday morning. Information is available via the KERI Discord channel.  
      C. KERISSE.org search engine provides access to extensive resources.  
      D. The KERI wizard chatGPT agent: [ChatGPT KERI Wizard](https://chatgpt.com/g/g-mTlHjxQCp-keri-wizard).  
-     E. Tutorials by Kent Bull via kermises.org.
+     E. Tutorials by Kent Bull via kerisse.org.
 
    - Michael will investigate governance models related to KERI and their implementation at GLEIF.
-   - Michael will also explore future marketing strategies to promote KERI's implementation.
+
+#### Governance Model Research
+
+Michael will investigate governance models to draw parallels for implementing a Qualified Student Identifier Issuer (QSII):  
+- **ToIP Governance Model:** Research via the Trust over IP (ToIP) site.  
+- **GLEIF Governance Framework:** Study the implementation of governance at GLEIF, starting with [GLEIF vLEI Lifecycle](https://www.gleif.org/en/vlei/the-lifecycle-of-a-vlei-issuer). This includes reviewing documents such as the vLEI Ecosystem Governance Framework and its technical requirements for KERI infrastructure.  
+
+---
+
+#### **3. Future Marketing Efforts**  
+Michael will take ownership of planning future marketing strategies to promote the implementation of KERI. This action is deferred to a later stage.
+
+These action points aim to advance understanding, governance, and adoption of KERI within relevant ecosystems while laying the groundwork for future initiatives.
+
+Other sources:
+
+[1] Introducing the vLEI Ecosystem Governance Framework - GLEIF https://www.gleif.org/en/vlei/introducing-the-vlei-ecosystem-governance-framework
+[2] [PDF] verifiable LEI (vLEI) Ecosystem Governance Framework v2 ... - GLEIF https://www.gleif.org/media/pages/vlei/introducing-the-vlei-ecosystem-governance-framework/26b8e0d300-1714038598/2023-12-15_vlei-egf-v2.0-technical-requirements-part-1-keri-infrastructure_v1.2_final.pdf
+[3] Understanding vLEI and the Use of KERI Architecture - Ubisecure https://www.ubisecure.com/legal-entity-identifier-lei/understanding-vlei-keri-architecture/
+[4] Home - Keri.one https://keri.one
+[7] Governance Framework for Academic Verifiable Credentials Using ... https://www.researchgate.net/publication/385573821_Governance_Framework_for_Academic_Verifiable_Credentials_Using_KERI_and_ACDC
+
 
 This summary encapsulates the discussions and action points from the session, emphasizing the strategic alignment of KERI with educational identity management and privacy considerations.
 
-Sources
-[1] Q&A about KERI | keri - Decentralized Identity Foundation https://identity.foundation/keri/docs/Q-and-A.html
-[2] Understanding vLEI and the Use of KERI Architecture - Ubisecure https://www.ubisecure.com/legal-entity-identifier-lei/understanding-vlei-keri-architecture/
-[3] [PDF] Designing a Self-Sovereign Identity System with KERI https://sonar.ch/documents/329884/files/Keller_Benjamin_2024.pdf
-[4] Keri Ramirez on LinkedIn: #keydataupdate #internationaleducation ... https://www.linkedin.com/posts/keramir_keydataupdate-internationaleducation-studentcaps-activity-7252844278962388993-iSuV
