@@ -7,7 +7,7 @@ Present: Michael Toppa, Henk van Cann
 #### **Key Discussion Points from the Session**
 
 1. **Interview Structure and Purpose**  
-   Business specialists will interview KERI experts using their own language and challenges as a starting point. The outcome should produce convincing material to "sell" KERI's benefits within specific verticals.
+   A two-way interview takes place between Business specialists and KERI experts using their own language and challenges as a starting point. The outcome should produce convincing material to "sell" KERI's benefits within specific business verticals.
 
 2. **Proposed Interview Questions for Identity Technology Purchasers**  
    - How does your organization currently manage decentralized identity, and what gaps exist in your solution?  
