@@ -57,6 +57,16 @@ Michael will take ownership of planning future marketing strategies to promote t
 
 These action points aim to advance understanding, governance, and adoption of KERI within relevant ecosystems while laying the groundwork for future initiatives.
 
+
+#### **Key Features of KERI Highlighted During the Session**
+
+| Feature                         | Description                                                                                       |
+|---------------------------------|---------------------------------------------------------------------------------------------------|
+| **Ledger-Less Design**          | Operates without reliance on a blockchain or ledger, ensuring flexibility and cost efficiency [1].|
+| **Self-Certifying Identifiers** | Cryptographically bound identifiers that ensure secure control without centralized dependencies [3].|                 |
+| **GDPR Compliance**             | Enables identifiers to be erased and forgotten as per global data protection regulations [2].    |
+| **Portability & Interoperability** | Identifiers are not tied to any specific ledger or platform, ensuring universal usability [1][4].|
+
 Other sources:
 
 [1] Introducing the vLEI Ecosystem Governance Framework - GLEIF https://www.gleif.org/en/vlei/introducing-the-vlei-ecosystem-governance-framework
