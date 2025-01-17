@@ -61,7 +61,8 @@ Michael will take ownership of planning future marketing strategies to promote t
 
 These action points aim to advance understanding, governance, and adoption of KERI within relevant ecosystems while laying the groundwork for future initiatives.
 
-#### **4. Michael expressed willingness to contribute** his time to interview others about KERI, similar to how Henk interviewed him during the session. This effort will not only promote KERI but also deepen Michael’s understanding of the KERI Suite.
+#### **4. Michael expressed willingness to contribute** 
+...his time to interview others about KERI, similar to how Henk interviewed him during the session. This effort will not only promote KERI but also deepen Michael’s understanding of the KERI Suite.
 
 #### **Key Features of KERI Highlighted During the Session**
 
