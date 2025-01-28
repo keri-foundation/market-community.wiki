@@ -41,8 +41,8 @@ Action: Henk
 ### Agenda-items
 
 - [X] Market & Community Lead - progress? GLEIF is thinking, others also welcome to suggest a Lead
-- [X] https://github.com/keri-foundation/market-community/wiki/Businesscase-Verifiable-Student-Identifier-(vSI)
-- [X] https://github.com/keri-foundation/market-community/wiki/Businesscase-Finema-Customers
+- [X] Report on Zoom session vSI: "https://github.com/keri-foundation/market-community/wiki/Businesscase-Verifiable-Student-Identifier-(vSI)
+- [X] Report on Zoom session "vWHATEVER": https://github.com/keri-foundation/market-community/wiki/Businesscase-Finema-Customers
 - [X] Coopetive structure and process
 
 <img width="684" alt="Screenshot 2025-01-28 at 15 54 00" src="https://github.com/user-attachments/assets/3d9503eb-218f-4404-9359-fec7dc023eb5" />
