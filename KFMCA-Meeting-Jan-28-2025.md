@@ -39,3 +39,5 @@ Action: Henk
 ### Agenda-items
 
 - [ ] Market & Community Lead - progress?
+- [ ] https://github.com/keri-foundation/market-community/wiki/Businesscase-Verifiable-Student-Identifier-(vSI)
+- [ ] https://github.com/keri-foundation/market-community/wiki/Businesscase-Finema-Customers
