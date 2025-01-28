@@ -39,14 +39,14 @@ KERI eliminates the need for such intermediaries by providing a direct, decentra
    - **Payment services associated with student IDs**
 
 6. **Action Points from the Call**  
-   - Henk will provide links for a student assistant to learn about KERI through various resources:  
+   - [X] Henk will provide links for a student assistant to learn about KERI through various resources; DONE:  
      A. Recorded presentations by Sam Smith on the resources page of the KERI website (e.g., [Vimeo Presentation](https://vimeo.com/459348260)).  
      B. Join the Implementers’ Call and KERI Suite Specification Call held every Tuesday morning. Information is available via the KERI Discord channel.  
      C. KERISSE.org search engine provides access to extensive resources.  
      D. The KERI wizard chatGPT agent: [ChatGPT KERI Wizard](https://chatgpt.com/g/g-mTlHjxQCp-keri-wizard).  
      E. Tutorials by Kent Bull via kerisse.org.
 
-   - Michael will investigate governance models related to KERI and their implementation at GLEIF.
+   - [ ] Michael will investigate governance models related to KERI and their implementation at GLEIF.
 
 #### Governance Model Research
 
