@@ -1,10 +1,12 @@
 **The bi-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT. They alternate with the "Setup" Meeting: setting up the Foundation that is held the other Tuesdays at the same time.**
 
-Present: Henk van Cann, ...
+Present: Henk van Cann, Michael Toppa, Maria from Keystate Capital
+
+Recording: https://us02web.zoom.us/rec/share/yqOcLNClYU8agAL4q-saoOZRLhDR5y9K7SaaJDs8lB213P1NrL9ZQXIRne6C5KE.OpFMuRNbf9KYNpVx
 
 ### [Report Jan 14](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Jan-14-2025)
 
-Business specialists interview KERI experts and use their own problems in their own language as a starting point, this interview results in convincing output to be used to "sell" KERI within the vertical.
+Business specialists interview KERI experts and use their own problems in their own language as a starting point. This interview results in convincing output that can be used to "sell" KERI within the vertical.
 
 - [X] Action: @henkvancann will formulate how this could be done in a structural way (after a few test rounds we could share the questions with other verticals). Test rounds will be performed in parallel with the year planning below.
 
@@ -46,3 +48,5 @@ Action: Henk
 <img width="684" alt="Screenshot 2025-01-28 at 15 54 00" src="https://github.com/user-attachments/assets/3d9503eb-218f-4404-9359-fec7dc023eb5" />
 
 <img width="670" alt="Screenshot 2025-01-28 at 15 54 11" src="https://github.com/user-attachments/assets/a9de25fe-9d67-438b-a8c1-ac9eb978ef03" />
+
+## Next meeting: [Feb 11 2025](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Feb-11-2025)
