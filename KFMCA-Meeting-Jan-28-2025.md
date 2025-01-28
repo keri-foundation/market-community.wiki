@@ -41,3 +41,8 @@ Action: Henk
 - [ ] Market & Community Lead - progress?
 - [ ] https://github.com/keri-foundation/market-community/wiki/Businesscase-Verifiable-Student-Identifier-(vSI)
 - [ ] https://github.com/keri-foundation/market-community/wiki/Businesscase-Finema-Customers
+- [ ] Cooptivity
+
+<img width="684" alt="Screenshot 2025-01-28 at 15 54 00" src="https://github.com/user-attachments/assets/3d9503eb-218f-4404-9359-fec7dc023eb5" />
+
+<img width="670" alt="Screenshot 2025-01-28 at 15 54 11" src="https://github.com/user-attachments/assets/a9de25fe-9d67-438b-a8c1-ac9eb978ef03" />
