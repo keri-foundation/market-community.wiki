@@ -1,4 +1,5 @@
-Nuttawut Kongsuwan, :
+H: Henk van Cann, KF
+N:Nuttawut Kongsuwan, Finema
 
 H: Why is it so hard to sell KERI to Finema customers? 
 N: Govs make well-known choices around standards. For example, the  International Travel Order ([ICAO](https://www.icao.int/security/fal/trip/Pages/default.aspx))*
