@@ -33,10 +33,10 @@ KERI’s autonomic identity model **can benefit organizations** in several key w
 6.	Interoperability Across Ecosystems: The system ensures seamless integration across platforms, making it easier for organizations to operate in diverse environments without sacrificing control or spending resources on interoperability and on obsolete security of intermediate infrastructure.
 
 Action: Henk 
- - [X] Start the exercise with healthKERI. asked for a reference, no response from Phil 28-1-2025; reminder sent
+ - [X] Start the exercise with healthKERI. asked for a reference
  - [X] Finema, Nuttawut Kongsuwan - status: asked for a reference
  - [X] Education (Michael Toppa) - status: appointment proposed
- - [ ] GLEIF, do it in an open-ended bi-directional way, initially 30 minutes
+ - [X] GLEIF, do it in an open-ended bi-directional way, initially 30 minutes, transported.
 
 ### Agenda-items
 
