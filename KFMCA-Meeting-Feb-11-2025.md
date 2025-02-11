@@ -13,3 +13,6 @@ Action: Henk
 - [X] Podcast series on the KERI Foundation website:
       Kim van Cann is hired to guide the process of improving the quality of the content in the AI-generated podcast. Erwin Overstegen is the principal for this assignment. Kim will contact respondents like Kent Bull, who offered to listen to the podcasts and improve the transcript.
       Sam has offered to do lectures/interviews on specific topics to edit/record and upload to the Foundation website.
+
+
+## Next meeting: [March 11 2025](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Mar-11-2025)
