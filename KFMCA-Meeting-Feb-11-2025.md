@@ -5,7 +5,8 @@ Present: Henk van Cann, ...
 ### [Report Jan 28](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Jan-28-2025)
 
 Action: Henk
- - [ ] GLEIF, do it in an open-ended bi-directional way, initially 30 minutes
+ - [X] GLEIF, do it in an open-ended bi-directional way, initially 30 minutes, Henk will ask Christoph for this. Done by e-mail Feb 11
+ - [ ] Report on the interview with GLEIF.
 
 ### Agenda-items
 
