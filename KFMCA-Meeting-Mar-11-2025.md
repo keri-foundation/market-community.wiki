@@ -10,3 +10,4 @@ Recording:
 - [ ] Podcast series progress
 - [ ] Sponsors?
 - [ ] Michael Toppa in General Slack Feb 2025: I was just looking at the upcoming Identiverse conference, and they're having a [Non-Human Identity Pavilion](https://identiverse.com/idv25/non-human-identity-pavilion/): "A staggering 80% of identity-related breaches relate to compromised Non-Human Identities, such as service accounts and API keys." It's sponsored by [the Non-Human Identity Management Group](https://nhimg.org/). This is the first I've heard of them, but I'm wondering if it's a group we've had contact with - it seems potentially very relevant for KERI.
+- [ ] Integrate Glossaries using Spec-Up-T between GLEIF and General-ToIP-KERI glossary?
