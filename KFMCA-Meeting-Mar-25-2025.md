@@ -10,7 +10,7 @@ Recording: X
 ### Agenda
 
 - [x] schedule for the spring and summer
-Schedule discussed and changes made ->
+Schedule discussed and changes made -> **Always on Tuesdays!**
 ![Screenshot 2025-03-25 at 16 56 31](https://github.com/user-attachments/assets/a6e61dd7-f7ef-44e3-850a-099befc136b3)
 
 - [ ] Henk adjusts the meeting calendar accordingly
