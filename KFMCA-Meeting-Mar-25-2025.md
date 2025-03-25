@@ -1,3 +1,4 @@
+
 The bi-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT. They alternate with the "Setup" Meeting: setting up the Foundation that is held the other Tuesdays at the same time.
 
 Present: Karla, McKenna, Samuel Smith, Henk van Cann, Maria
@@ -8,8 +9,9 @@ Recording: X
 
 ### Agenda
 
-- [ ] schedule for the spring and summer
-![Schedule KF meetings spring and summer 2025](https://hackmd.io/_uploads/S1D-bwlp1l.png)
+- [x] schedule for the spring and summer
+
+![Screenshot 2025-03-25 at 16 56 31](https://github.com/user-attachments/assets/a6e61dd7-f7ef-44e3-850a-099befc136b3)
 
 - [ ] Podcast series progress
 
