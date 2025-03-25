@@ -10,10 +10,19 @@ Recording: X
 ### Agenda
 
 - [x] schedule for the spring and summer
-
+Schedule discussed and changes made ->
 ![Screenshot 2025-03-25 at 16 56 31](https://github.com/user-attachments/assets/a6e61dd7-f7ef-44e3-850a-099befc136b3)
 
-- [ ] Podcast series progress
+- [ ] Henk adjusts the meeting calendar accordingly
+
+- [X] Karla brings up the point of the plan and distribution list/invitations for the KFMCA meetings.
+{ We wait until after the IIW when we can actively engage people to participate in those meetings}
+
+vLEI projects are welcome, KERI and music industry, Provenant, HealthKERI, KERI, and education, etc. We're green field, and old plans are still available,e.g., a 16-week four-step program to chart a business vertical (see the earlier reports of this KFMCA meetings)
+
+- [X] Podcast series progress
+
+{Karla is to-go-to person for checks of vLEI related content}
 
 Erwin Overstegen reports today:
 Kim made the first podcast with a PowerPoint presentation. That looks good.
@@ -29,6 +38,7 @@ In conclusion: Kim is progressing with working out the process and testing suita
 https://drive.google.com/drive/folders/12z0oBYgLwFZ09w7C6U6FyO6DggQDBUpf?usp=sharing
 
 - [ ] Integrate Glossaries using Spec-Up-T between GLEIF and General-ToIP-KERI glossary
+{Karla is to-go-to person for checks of vLEI definitions and the hard work of getting them into Spec-Up-T}
 
 Legacy version: https://kordwarshuis.github.io/vlei-glossary/
 
