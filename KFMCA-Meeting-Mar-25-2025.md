@@ -9,6 +9,19 @@ Recording:
 ### Agenda
 - [ ] Podcast series progress
 
+Erwin Overstegen reports today:
+Kim made the first podcast with a PowerPoint presentation. That looks good.
+Also two shorter podcasts (for management). That goes well and also with different voices (which makes it a bit less artificial).
+
+We noticed that there is a lot of overlap in the longer podcasts. Combining overlapping topics in the long (content) podcasts is the idea. Otherwise, it becomes too much to listen to, and probably 99% will drop out.
+Kim has also made an overview of the relevant documents per topic.
+
+What we still have to work on, is better content clarification and use cases. AI comes up with the same open doors and blockchain use cases (which are of no use to you). This needs to be worked out more specifically for the podcasts. We also need to provide content for the topics “Security - weathered” and “Its and Bits”.
+
+In conclusion: Kim is progressing with working out the process and testing suitable tooling. This results in good podcasts, for which we need to provide the content in a more specific and creative way. I also think visuals are a good addition.
+
+https://drive.google.com/drive/folders/12z0oBYgLwFZ09w7C6U6FyO6DggQDBUpf?usp=sharing
+
 - [ ] Integrate Glossaries using Spec-Up-T between GLEIF and General-ToIP-KERI glossary
 
 Legacy version: https://kordwarshuis.github.io/vlei-glossary/
