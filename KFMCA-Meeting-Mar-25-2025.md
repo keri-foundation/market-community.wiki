@@ -7,6 +7,8 @@ Recording:
 ### [Report Mar 11](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Mar-11-2025)
 
 ### Agenda
+
+- [ ] schedule for the spring and summer
 - [ ] Podcast series progress
 
 Erwin Overstegen reports today:
