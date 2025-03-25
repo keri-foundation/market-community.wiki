@@ -9,7 +9,7 @@ Recording: X
 ### Agenda
 
 - [ ] schedule for the spring and summer
-![image](https://hackmd.io/_uploads/S1D-bwlp1l.png)
+![Schedule KF meetings spring and summer 2025](https://hackmd.io/_uploads/S1D-bwlp1l.png)
 
 - [ ] Podcast series progress
 
