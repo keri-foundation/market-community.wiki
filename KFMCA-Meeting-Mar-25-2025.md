@@ -10,4 +10,7 @@ Recording:
 - [ ] Podcast series progress
 
 - [ ] Integrate Glossaries using Spec-Up-T between GLEIF and General-ToIP-KERI glossary
-https://henkvancann.github.io/vlei-glossary/
+
+Legacy version: https://kordwarshuis.github.io/vlei-glossary/
+
+Bootstrap version: https://dwarshuis.com/test/vlei-glossary/
