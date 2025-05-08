@@ -11,4 +11,4 @@ Welcome to KERI foundation Market and Community wiki!
 ## All meetings have been reported as a WIKI page, looking for a specific one? see the right menu for a clickable list.
 
 ## Next up
-See the right menu and select the latest + add 4 four weeks if needed :)
+See the right menu and select the latest + add four weeks if needed :)
