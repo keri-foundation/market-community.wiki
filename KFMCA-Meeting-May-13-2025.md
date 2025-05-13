@@ -8,6 +8,16 @@ Recording:
 
 ### Agenda
 
+We plan to have KERI-based projects regularly give updates on their activities and results.
+
+Why?
+
+- Showcase Real-World Applications
+- Feedback Loops & Community Validation
+- Bridge with Ecosystem Trends - OpenID, DIDComm, EUDI Wallets, eIDAS 2.0, or ZKPs
+- Encourage Contributions and Collaboration
+- Being transparent about “what didn’t work”
+
 - [ ] HealthKERI update presentation
 
 - [x] [schedule for the spring and summer](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Mar-25-2025)
