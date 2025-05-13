@@ -2,7 +2,7 @@ The four-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT. The
 
 Present: Karla McKenna, Henk van Cann
 
-Recording: 
+Recording: https://drive.google.com/file/d/1cY1cmAlqupCoiRt5p6JI4WHNTDQDonM6/view?usp=drive_link
 
 ### [Report Mar 25](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Mar-25-2025)
 
@@ -18,8 +18,7 @@ Why?
 - Encourage Contributions and Collaboration
 - Being transparent about “what didn’t work”
 
-- [ ] HealthKERI update presentation
+- [X] HealthKERI update presentation
 
 - [x] [schedule for the spring and summer](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Mar-25-2025)
 
-- [ ] ...
