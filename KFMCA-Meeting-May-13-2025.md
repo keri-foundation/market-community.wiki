@@ -27,7 +27,7 @@ Some observations:
 
 Related after-burner question: How to package this better KERI-based solution? TLS+, TLSD (decentralised) STLS (Secure...)? A century ago, cars had "horsepower"; they bridged the old world with the new. How do we bridge X.509/TLS to KERI?
 
-**If you have more observations that were interesting to you, feel free to comment below!**
+**If you have more observations that were interesting to you, feel free to amend this wiki page**
  
 
 
