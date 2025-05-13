@@ -20,5 +20,16 @@ Why?
 
 - [X] HealthKERI update presentation
 
+Some observations:
+- healthKERI has a mechanism for (long-term) signatures to survive key rotation
+- Feedback from a test group was: use TLS to do your exchange. But the whole point is to replace TLS :) -> With a far more secure and decentralised KERISuite-based solution.
+- getting people to understand that issuance of a vLEI is the one-time version of what CAs are doing over and over again
+
+Related after-burner question: How to package this better KERI-based solution? TLS+, TLSD (decentralised) STLS (Secure...)? A century ago, cars had "horsepower"; they bridged the old world with the new. How do we bridge X.509/TLS to KERI?
+
+**If you have more observations that were interesting to you, feel free to comment below!**
+ 
+
+
 - [x] [schedule for the spring and summer](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Mar-25-2025)
 
