@@ -1,17 +1,17 @@
 The four-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT. They alternate with the "Setup" Meeting: setting up the Foundation that is held Tuesdays at the same time in the intervening second week.
 
-Present: around 20 people interested
+Present: {TBW}
 
-Recording: https://drive.google.com/file/d/1cY1cmAlqupCoiRt5p6JI4WHNTDQDonM6/view?usp=drive_link
+Recording: 
 
 ### [Report Mar 25](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-May-13-2025)
 
 ### Agenda
 
-
+- Host: Karla McKenna
 
 Latest:
-- [ ] Related after-burner question of last week: Market adoption of the KERI-based identifier system and its implementations
+- [ ] Henk: Related after-burner question of last week: Market adoption of the KERI-based identifier system and its implementations
 
 Regular: We plan to have KERI-based projects regularly give updates on their activities and results.
 
