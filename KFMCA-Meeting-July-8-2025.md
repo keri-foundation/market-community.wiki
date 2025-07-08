@@ -4,7 +4,7 @@ Present: over 10 people, see recording
 
 Recording:
 
-### [Report Jun 10](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Jun-10-2025)
+### [Report June 10](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Jun-10-2025)
 
 ### Agenda
 
