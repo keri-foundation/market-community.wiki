@@ -2,9 +2,9 @@ The four-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT. The
 
 Present: over 10 people, see recording
 
-Recording: https://drive.google.com/file/d/1oFV-OGiOtOCHmiaFpwCBRp2RAzX_ymBG/view?usp=drive_link
+Recording:
 
-### [Report Mar 25](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-May-13-2025)
+### [Report Jun 10](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Jun-10-2025)
 
 ### Agenda
 
