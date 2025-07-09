@@ -8,10 +8,9 @@ Recording:
 
 ### Agenda
 
-- Host: Karla McKenna
+- Host: Henk van Cann (Karla McKenna vacation)
 
-Latest:
-- [X] Henk: Related after-burner question of last week: Market adoption of the KERI-based identifier system and its implementations. We decided to have an open discussion next time based on a presentatie of Stephan Wolf on July 8.
+
 
 Regular: We plan to have KERI-based projects regularly give updates on their activities and results.
 
@@ -23,7 +22,7 @@ Why?
 - Encourage Contributions and Collaboration
 - Being transparent about “what didn’t work”
 
-- [ ] Verifiable.Trade presentation and discussion
+- [ ] Verifiable.Trade presentation and discussion: Stephan Wolf.
 
 Some observations:
 {TBW}
