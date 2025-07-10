@@ -2,7 +2,11 @@ The four-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT. The
 
 Present: over 10 people, see recording
 
-Recording:
+Recording: https://drive.google.com/file/d/103KsPFeaheTonuB3cMZKGhlMIKMIOOn1/view (Thanks to Maria, Adrianople Group)
+
+PNG of slides of the presentation leading into discussion (thanks to Stephan Wolf): 
+<img width="841" height="595" alt="250707_KF-VTF_v1 0-pngofslides" src="https://github.com/user-attachments/assets/70dc0ec9-2b6e-420e-b4e4-8c57c78f9bed" />
+
 
 ### [Report June 10](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Jun-10-2025)
 
