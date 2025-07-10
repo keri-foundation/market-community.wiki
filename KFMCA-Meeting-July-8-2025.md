@@ -1,19 +1,18 @@
 The four-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT. They alternate with the "Setup" Meeting: setting up the Foundation that is held Tuesdays at the same time in the intervening second week.
 
-Present: over 10 people, see recording
+Present: over 25 people, see recording
 
 Recording: https://drive.google.com/file/d/103KsPFeaheTonuB3cMZKGhlMIKMIOOn1/view (Thanks to Maria, Adrianople Group)
 
-PNG of slides of the presentation leading into discussion (thanks to Stephan Wolf): https://github.com/user-attachments/assets/70dc0ec9-2b6e-420e-b4e4-8c57c78f9bed
-
+PNG of slides of the presentation preparing the following discussion (thanks to Stephan Wolf): https://github.com/user-attachments/assets/70dc0ec9-2b6e-420e-b4e4-8c57c78f9bed
 
 ### [Report June 10](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Jun-10-2025)
+
+**IMPORTANT NOTICE: There'll be no KFMCA meeting on August 5, the next one will be Sept 2 2025**
 
 ### Agenda
 
 - Host: Henk van Cann (Karla McKenna vacation)
-
-
 
 Regular: We plan to have KERI-based projects regularly give updates on their activities and results.
 
@@ -25,10 +24,31 @@ Why?
 - Encourage Contributions and Collaboration
 - Being transparent about “what didn’t work”
 
-- [ ] Verifiable.Trade presentation and discussion: Stephan Wolf.
+- [X] Verifiable.Trade presentation and discussion: Stephan Wolf.
 
 Some observations:
-{TBW}
+The meeting focused on developing a protocol for sharing information across supply chains and finance processes, emphasizing the importance of integrating national digital ID schemes with the vLEI system; without weakening KERI/vLEI.
+
+Multiple weakenings possible:
+- weaker vLEI governance
+- liability aspects
+- middlemen; eIDAS introduces TSPs
+
+Discussions covered the challenges of verifying individual and organizational identities, the potential for trust service providers (as in eIDAS and the EUID to become vLEI issuers, and the need for a political mandate to expand the digital identity ecosystem. The participants agreed to create a specification outlining broader objectives and to form a small team to address conceptual issues related to attestation and real-time verification of information.
+
+Next steps/Action points:
+
+Henk and KERI Foundation to initiate the creation of a specification document outlining objectives for integrating national ID schemes with the vLEI system.
+
+Ivan and Christoph will contribute to the development of the specification. Stephan will assist with the creation of the specification and provide input based on his expertise.
+
+KERI Foundation and GLEIF to lead efforts in bridging national ID schemes with the vLEI system.
+
+The KERI Foundation will invite meeting participants to contribute to specification development through the KERI Foundation meeting agenda.
+Provenant (represented by Randy Warsaw) to participate in discussions about real-time verification integration.
+
+KERI Foundation and GLEIF to explore potential fundraising opportunities for implementing the integration project based on the developed specification.
+
 
 **If you have more observations that were interesting to you, feel free to amend this wiki page**
 
