@@ -34,7 +34,7 @@ Multiple weakenings possible:
 - liability aspects
 - middlemen; eIDAS introduces TSPs
 
-Discussions covered the challenges of verifying individual and organizational identities, the potential for trust service providers (as in eIDAS and the EUID to become vLEI issuers, and the need for a political mandate to expand the digital identity ecosystem. The participants agreed to create a specification outlining broader objectives and to form a small team to address conceptual issues related to attestation and real-time verification of information.
+The discussions addressed the challenges of using vLEI/KERI in a legally recognized manner, as neither is currently acknowledged by governments in Europe, Asia, or other regions. A proposed solution is to cryptographically link vLEIs to national identity schemes, effectively enabling an endorsement by the relevant trust service provider. Crucially, this endorsement must be verifiable at runtime, particularly in cases such as credential revocation. KERI could be extended to support TLS-based mechanisms to facilitate this functionality. The group expressed a great interest in exploring this further and resolving the issue. The participants agreed to create a specification outlining broader objectives and to form a small team to address conceptual issues related to attestation and real-time verification of information.
 
 Next steps/Action points:
 
