@@ -28,6 +28,7 @@ Why?
 
 Some observations:
 The meeting focused on developing a protocol for sharing information across supply chains and finance processes, emphasizing the importance of integrating national digital ID schemes with the vLEI system; without weakening KERI/vLEI.
+[250708_vLEI-and-national-IDs-for-trade_v1.0.pdf](https://github.com/user-attachments/files/21182743/250708_vLEI-and-national-IDs-for-trade_v1.0.pdf)
 
 Multiple weakenings possible:
 - weaker vLEI governance
