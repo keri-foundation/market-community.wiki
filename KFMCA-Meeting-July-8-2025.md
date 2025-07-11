@@ -6,6 +6,8 @@ Recording: https://drive.google.com/file/d/103KsPFeaheTonuB3cMZKGhlMIKMIOOn1/vie
 
 PNG of slides of the presentation preparing the following discussion (thanks to Stephan Wolf): https://github.com/user-attachments/assets/70dc0ec9-2b6e-420e-b4e4-8c57c78f9bed
 
+Slidedeck in pdf -> [250708_vLEI-and-national-IDs-for-trade_v1.0.pdf](https://github.com/user-attachments/files/21182743/250708_vLEI-and-national-IDs-for-trade_v1.0.pdf)
+
 ### [Report June 10](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Jun-10-2025)
 
 **IMPORTANT NOTICE: There'll be no KFMCA meeting on August 5, the next one will be Sept 2 2025**
@@ -28,7 +30,7 @@ Why?
 
 Some observations:
 The meeting focused on developing a protocol for sharing information across supply chains and finance processes, emphasizing the importance of integrating national digital ID schemes with the vLEI system; without weakening KERI/vLEI.
-[250708_vLEI-and-national-IDs-for-trade_v1.0.pdf](https://github.com/user-attachments/files/21182743/250708_vLEI-and-national-IDs-for-trade_v1.0.pdf)
+
 
 Multiple weakenings possible:
 - weaker vLEI governance
