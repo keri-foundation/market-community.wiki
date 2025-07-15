@@ -52,6 +52,7 @@ Provenant (represented by Randy Warsaw) to participate in discussions about real
 
 KERI Foundation and GLEIF to explore potential fundraising opportunities for implementing the integration project based on the developed specification.
 
+Henk gets back with a separate meeting on various licenses and how they currently sketch the landscape around the KERISuite.
 
 **If you have more observations that were interesting to you, feel free to amend this wiki page**
 
