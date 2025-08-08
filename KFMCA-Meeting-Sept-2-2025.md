@@ -6,7 +6,7 @@ Recording:
 
 
 ### Agenda
-- Actionpoints last meeting https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-July-2-2025: 
+- Actionpoints last meeting https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-July-8-2025: 
 
 - Host: Karla McKenna
 
