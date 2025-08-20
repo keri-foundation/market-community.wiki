@@ -20,7 +20,7 @@ Why?
 - Encourage Contributions and Collaboration
 - Being transparent about “what didn’t work”
 
-## Today's Presentation: [HCF](https://humancolossus.foundation/), presenter ?
+## Today's Presentation: [Human Colossus Foundation](https://humancolossus.foundation/), presenter ?
 
 ##### Status: confirmed
 
