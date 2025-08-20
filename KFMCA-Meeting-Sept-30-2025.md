@@ -22,6 +22,8 @@ Why?
 
 ## Today's presentation: [Switchcord](https://projectcatalyst.io/funds/13/cardano-use-cases-concept/switchchord-amplifying-rights-management-with-trusted-data)
 
+##### Status: confirmed
+
 Some observations:
 
 
