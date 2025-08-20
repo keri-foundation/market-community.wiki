@@ -10,6 +10,12 @@ Recording:
 
 - Host: Karla McKenna
 
+#### Facts about planned sessions: 
+
+- [ ] Sept 30 Switchcord (confirmed), topic?
+- [ ] October 2025 - Human Collossos (confirmed), topic, speaker
+- [ ] Nov 2025 - Cardano (to be asked)
+
 Regular: We plan to have KERI-based projects regularly give updates on their activities and results.
 
 Why?
