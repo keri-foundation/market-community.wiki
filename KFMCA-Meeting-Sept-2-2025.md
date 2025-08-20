@@ -20,6 +20,9 @@ Why?
 - Encourage Contributions and Collaboration
 - Being transparent about “what didn’t work”
 
+## Today's Presentation: [GLEIF's hackatons](https://www.gleif.org/en/newsroom/events/gleif-vlei-hackathon-2025), presenter Kent Bull
+
+##### Status: confirmed
 
 Some observations:
 
