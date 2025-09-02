@@ -28,7 +28,9 @@ Why?
 
 ## Today's Presentation: [GLEIF's hackatons](https://www.gleif.org/en/newsroom/events/gleif-vlei-hackathon-2025), presenters Kent Bull and Esteban Garcia.
 
-##### Status: confirmed
+##### Status: held
+
+Link to the slides: https://docs.google.com/presentation/d/1RfIzFTstTQr7jBdoC_djjtp2FBZM_gwf/edit?usp=sharing&ouid=106966258930068085511&rtpof=true&sd=true
 
 **Useful links:**
 Hackathon Links:
@@ -44,6 +46,16 @@ General GLEIF and vLEI information:
 - GLEIF: https://www.gleif.org/en
 
 **Some observations**:
+Quick recap
+
+The meeting focused on discussing a GLEIF hackathon initiative aimed at promoting the adoption of vLEI technology through applications in the entertainment and music industry. Esteban and Kent provided details about the hackathon structure, including registration process, prize pool, and upcoming events in multiple cities, while highlighting the support and training materials available to participants. The discussion covered the development of training materials, challenges faced in preparation, and the broader implications for fostering relationships and integrations across communities in the decentralized identity space.
+
+Next steps
+
+Team 2 Hackathon participants to submit proposals by September 21st.
+The GLEIF team will communicate shortlisted proposals for Teams 1 and 3 by the week of September 7th.
+Hackathon participants are to develop their submissions within the allocated timeframes.
+
 
 
 **If you have more observations that were interesting to you, feel free to amend this wiki page**
