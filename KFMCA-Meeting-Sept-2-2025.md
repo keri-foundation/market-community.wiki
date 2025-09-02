@@ -30,7 +30,20 @@ Why?
 
 ##### Status: confirmed
 
-Some observations:
+**Useful links:**
+Hackathon Links:
+- Hackathon: https://www.gleif.org/en/newsroom/events/gleif-vlei-hackathon-2025
+- Blogpost: https://www.gleif.org/en/newsroom/blog/vlei-hackathon-all-you-need-to-succeed
+- Training (Jupyter notebooks): https://github.com/GLEIF-IT/vlei-trainings
+
+Theme 2 is open for registrations:
+- https://app.apixplatform.com/h1/gleif-hackathon25-2
+
+General GLEIF and vLEI information:
+- vLEI: https://www.gleif.org/en/organizational-identity/introducing-the-verifiable-lei-vlei
+- GLEIF: https://www.gleif.org/en
+
+**Some observations**:
 
 
 **If you have more observations that were interesting to you, feel free to amend this wiki page**
