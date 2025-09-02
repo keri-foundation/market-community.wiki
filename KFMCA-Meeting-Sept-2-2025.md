@@ -12,8 +12,8 @@ Recording:
 
 #### Facts about planned sessions: 
 
-- [ ] Sept 30 Switchcord (confirmed), topic?
-- [ ] October 2025 - Human Collossos (confirmed), topic, speaker
+- [ ] Sept 30 Switchchord (confirmed), topic: Application in entertainment & music industry
+- [ ] October 2025 - Human Colossos (confirmed), topic, speaker
 - [ ] Nov 2025 - Cardano (to be asked)
 
 Regular: We plan to have KERI-based projects regularly give updates on their activities and results.
