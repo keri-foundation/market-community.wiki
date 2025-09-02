@@ -1,6 +1,6 @@
 The four-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT. They alternate with the "Setup" Meeting: setting up the Foundation that is held Tuesdays at the same time in the intervening second week.
 
-Present: 
+Present: Karla McKenna, Sam Smith, Philip Feairheller, Fergal, Hans Maatman, Daniel Lenksjö, Maria Saavedra, Tom Fitzpatrick, Contract Level, Rainer Bischoff, Adrianople, Ed Eykholt, Esteban Garcia, Henk van Cann, Charles Lanahan, Kent Bull
 
 Recording: 
 
