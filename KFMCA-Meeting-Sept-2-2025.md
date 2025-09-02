@@ -2,7 +2,8 @@ The four-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT. The
 
 Present: Karla McKenna, Sam Smith, Philip Feairheller, Fergal, Hans Maatman, Daniel Lenksjö, Maria Saavedra, Tom Fitzpatrick, Contract Level, Rainer Bischoff, Adrianople, Ed Eykholt, Esteban Garcia, Henk van Cann, Charles Lanahan, Kent Bull
 
-Recording: 
+Recording: https://us02web.zoom.us/rec/share/4wNzM7FP1OCzG4y-cZ2vxRByFS5eAhh3sfa7Y-7OBjbbCm7t9B5ccsZ6G_ZaQUKG.gDTh4l5F0hL2hjKL?startTime=1756825132000
+Passcode: +Hs7Wg8y
 
 
 ### Agenda
