@@ -41,18 +41,18 @@ The discussions addressed the challenges of using vLEI/KERI in a legally recogni
 
 Next steps/Action points:
 
-Henk and KERI Foundation to initiate the creation of a specification document outlining objectives for integrating national ID schemes with the vLEI system.
+A. Henk and KERI Foundation to initiate the creation of a specification document outlining objectives for integrating national ID schemes with the vLEI system.
 
-Ivan and Christoph will contribute to the development of the specification. Stephan will assist with the creation of the specification and provide input based on his expertise.
+B. Ivan and Christoph will contribute to the development of the specification. Stephan will assist with the creation of the specification and provide input based on his expertise.
 
-KERI Foundation and GLEIF to lead efforts in bridging national ID schemes with the vLEI system.
+C. KERI Foundation and GLEIF to lead efforts in bridging national ID schemes with the vLEI system.
 
-The KERI Foundation will invite meeting participants to contribute to specification development through the KERI Foundation meeting agenda.
+D. The KERI Foundation will invite meeting participants to contribute to specification development through the KERI Foundation meeting agenda.
 Provenant (represented by Randy Warsaw) to participate in discussions about real-time verification integration.
 
-KERI Foundation and GLEIF to explore potential fundraising opportunities for implementing the integration project based on the developed specification.
+E. KERI Foundation and GLEIF to explore potential fundraising opportunities for implementing the integration project based on the developed specification.
 
-Henk gets back with a separate meeting on various licenses and how they currently sketch the landscape around the KERISuite.
+F. Henk gets back with a separate meeting on various licenses and how they currently sketch the landscape around the KERISuite.
 
 **If you have more observations that were interesting to you, feel free to amend this wiki page**
 
