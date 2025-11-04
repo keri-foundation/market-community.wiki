@@ -20,7 +20,7 @@ Why?
 - Encourage Contributions and Collaboration
 - Being transparent about “what didn’t work”
 
-## Today's Presentation: DKMS Alliance by [Human Colossus Foundation](https://humancolossus.foundation/), presenter Robert Mitwicki and [], presenter Georg Greve, title: presentation by DKMS Alliance.
+## Today's Presentation: DKMS Alliance by [Human Colossus Foundation](https://humancolossus.foundation/), presenter Robert Mitwicki and [Vereign.com](https://vereign.com), presenter Georg Greve, title: presentation by DKMS Alliance.
 
 ##### Status: held
 
