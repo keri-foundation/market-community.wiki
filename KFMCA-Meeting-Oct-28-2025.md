@@ -74,6 +74,6 @@ Georg
 
 ## Next meetings
 
-- [ ] The (alternating) KF Setup meeting Zoom time slot will be used to discuss topics and the organization of the in-person conference KERICONF26 in Lehi, Utah. The KERISuite Conference, held from April 21-23, has been conveniently planned a week before IIW spring 2026.
+- [x] The (alternating) KF Setup meeting Zoom time slot will be used to discuss topics and the organization of the in-person conference KERICONF26 in Lehi, Utah. The KERISuite Conference, held from April 21-23, has been conveniently planned a week before IIW spring 2026.
 
 - [x] [schedule for the spring, summer and autumn](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Mar-25-2025)
