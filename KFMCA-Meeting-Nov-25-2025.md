@@ -1,6 +1,6 @@
 The four-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT. They alternate with the "Setup" meeting, which sets up the Found is held on Tuesdays at the same time in the intervening second week.
 
-Present: around 10-15 community members
+Present: 24 community members
 
 Recording: 
 
