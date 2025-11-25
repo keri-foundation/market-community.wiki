@@ -2,7 +2,9 @@ The four-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT. The
 
 Present: 24 community members
 
-Recording: 
+Recording:  https://us02web.zoom.us/rec/share/LRUdXnBwcr7vQzi1ze72GNC9X_HHwivi0bZOh2c4OgTLFgZtK4DNKDjqxHZEo1SZ.rpwZZNKPYE9XU3T7
+
+Passcode: !%L6*2%C
 
 ### Agenda
 - Actionpoints last meeting https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Oct-28-2025: 
@@ -27,8 +29,20 @@ Why?
 
 ##### Status: confirmed
 
-Some observations:
+#### Some observations
 
+Thank you for this great presentation, Thomas and Fergal. To others: just see the recording above for the live (!) demo and how Fergal silently juggled QR codes and pages around on computer and mobile phone like an artist, while Thomas timed the words perfectly in a natural flow. Well done!
+
+
+#### Veridian applications:
+
+Document signing - upload on the internet - not limited but able to selectively sign certain aspects of the document.
+
+Tadamon, Whitelabel of the KERISuite-based Veridian wallet, alternative onboarding, and according to Thomas you helped improving the User Experience. 
+
+GuildOne, whitelabel of the KERISuite-based Veridian wallet, cross-domain interoperability between permissioned and permission-less systems
+
+Cardano becoming QVI and the first provider of a mobile vLEI platform
 
 **If you have more observations that were interesting to you, feel free to amend this wiki page**
 
