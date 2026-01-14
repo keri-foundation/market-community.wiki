@@ -47,6 +47,9 @@ Paul has been an active participant in the XBRL community for over 20 years, and
 
 Prior to his role with XBRL International, Paul was Chief Technical Officer at CoreFiling, with responsibility for the development for CoreFiling's suite of XBRL products. In this role, Paul was actively involved in the implementation of XBRL projects from around the world.
 
+#### Photo
+![1516182015363](https://github.com/user-attachments/assets/b37e8982-5a8f-462b-a7dc-bc99025667a1)
+
 #### Some observations
 
 
