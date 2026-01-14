@@ -26,8 +26,26 @@ Why?
 
 ## Today's presentation: XBRL working group, Paul Warren
 
+### Session: 
+Digital Signatures in XBRL Reports
 
-##### Status: settled
+Speaker: XBRL International, Paul Warren, Technical Director
+
+
+#### The main topic of the session:
+The session will cover the application of digital signatures to XBRL reports, and will discuss both technical and process issues specific to this domain.
+
+#### Importance
+eXtensible Business Reporting Language (XBRL) is an open standard used globally for a broad range of different business reports. In many reporting scenarios, ensuring the authenticity and integrity of reports is critical. Digital signatures are well-placed to provide this for XBRL's digital reports, particularly in combination with verifiable identifiers such as the vLEI, but there are many technical and process challenges that need to be overcome to enable widespread adoption.
+
+This session will explore these challenges and provide background on the XBRL standard, the different ways it is used today, and a brief discussion of future developments.
+
+### Bio of the speaker
+In his role as Technical Director of XBRL International, Paul takes responsibility for overseeing the development and maintenance of the XBRL technical standards.
+
+Paul has been an active participant in the XBRL community for over 20 years, and is a past chair of the XBRL Specification and Versioning Working Groups.
+
+Prior to his role with XBRL International, Paul was Chief Technical Officer at CoreFiling, with responsibility for the development for CoreFiling's suite of XBRL products. In this role, Paul was actively involved in the implementation of XBRL projects from around the world.
 
 #### Some observations
 
