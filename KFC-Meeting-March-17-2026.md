@@ -43,6 +43,7 @@ Would bringing the presented solution to market help propel the KERI Suite and G
 The short answer is affirmative, join us for the demo and discussion!
 
 ### Bio of the speaker
+Ed is an experienced software product and team leader who has recently spending lots of time at his computer. Inspired years ago by the broad adoption and use of MetaMask and 1Password as useful, trusted browser extensions, he’s been motivated to deliver something like a mash-up of those, tailored for the needs of KERI and vLEI ecosystem participants, with strong key management, authentication, signing, and more.
 
 #### Photo
 
