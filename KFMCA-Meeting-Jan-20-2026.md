@@ -26,6 +26,9 @@ Why?
 
 ## Today's presentation: XBRL working group, Paul Warren
 
+<img width="1280" height="720" alt="KFMCA - XBRL International v 1 1" src="https://github.com/user-attachments/assets/3704f6c8-0dea-46c9-8dee-ff73ef76e370" />
+
+
 ### Session: 
 Digital Signatures in XBRL Reports
 
