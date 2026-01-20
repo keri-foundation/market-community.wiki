@@ -55,6 +55,8 @@ Prior to his role with XBRL International, Paul was Chief Technical Officer at C
 
 #### Some observations
 
+Perpetual signing:
+https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
 
 **If you have more observations that were interesting to you, feel free to amend this wiki page**
 
