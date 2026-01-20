@@ -1,11 +1,10 @@
 The four-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT. 
 _They alternate with the "Setup" meeting, which sets up the Found is held on Tuesdays at the same time in the intervening second week._
 
-Present:  {number of} community members
+Present:  around 12-15 community members
 
-Recording: 
-
-Passcode: 
+Recording: https://us02web.zoom.us/rec/share/P9YfzfjyPaAViAJBedxEmnf-31oLGknKDHWrNT-G0NGQMwHrjADJgqoJWbY2f-5X.xWweIt38c9XWibcg?startTime=1768924976000
+Passcode: ?c9KkMxr
 
 ### Agenda
 - Actionpoints last meeting https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Nov-25-2025: 
