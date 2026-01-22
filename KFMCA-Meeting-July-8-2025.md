@@ -8,7 +8,7 @@ PNG of slides of the presentation preparing the following discussion (thanks to 
 
 Slidedeck in pdf -> [250708_vLEI-and-national-IDs-for-trade_v1.0.pdf](https://github.com/user-attachments/files/21182743/250708_vLEI-and-national-IDs-for-trade_v1.0.pdf)
 
-### [Report June 10](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Jun-10-2025)
+### [Report June 10](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-June-10-2025)
 
 **IMPORTANT NOTICE: There'll be no KFMCA meeting on August 5, the next one will be Sept 2 2025**
 
