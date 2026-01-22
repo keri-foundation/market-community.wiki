@@ -24,7 +24,7 @@ Why?
 - Encourage Contributions and Collaboration
 - Being transparent about “what didn’t work”
 
-## Today's presentation: XBRL working group, Paul Warren
+## Today's presentation: XXXXX by YYYYY
 
 ### Session: 
 
