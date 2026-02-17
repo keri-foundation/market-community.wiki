@@ -41,7 +41,7 @@ Speaker: Joseph Hunsaker
 ### Bio of the speaker
 
 #### Photo
-![YYYYYYYYYYYYY]()
+added to invite banner
 
 #### Some observations
 
