@@ -8,6 +8,11 @@ Recording:
 Passcode: 
 
 ### Agenda
+
+#### News on the CONF
+
+<img width="583" height="313" alt="Screenshot 2026-02-17 at 17 13 18" src="https://github.com/user-attachments/assets/83192830-0a83-431e-b906-72c0c8034b5a" />
+
 - Actionpoints last meeting https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Jan-20-2026: 
 
 The (alternating) KF Setup meeting Zoom time slot will be used to discuss topics and the organization of the in-person conference KERICONF26 in Lehi, Utah. The KERISuite Conference, held from April 21-23, has been conveniently planned together with the SEDI conference and a week before IIW spring 2026.
