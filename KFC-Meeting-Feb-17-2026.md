@@ -24,12 +24,14 @@ Why?
 - Encourage Contributions and Collaboration
 - Being transparent about “what didn’t work”
 
-## Today's presentation: XXXXX by YYYYY
+## Today's presentation: Building KERI services with Claude code and AWS by Joseph Hunsaker
+
+![KFMCA - Anthropic CLAUDE](https://github.com/user-attachments/assets/23f94213-ce36-4488-a679-32f7dabf79a0)
 
 ### Session: 
 
 
-Speaker: 
+Speaker: Joseph Hunsaker
 
 
 #### The main topic of the session:
