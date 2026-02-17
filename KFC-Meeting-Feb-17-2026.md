@@ -11,7 +11,26 @@ Passcode:
 
 #### News on the CONF
 
-<img width="583" height="313" alt="Screenshot 2026-02-17 at 17 13 18" src="https://github.com/user-attachments/assets/83192830-0a83-431e-b906-72c0c8034b5a" />
+The News for The CONF26:
+
+Since last week, we have Kaytlin Stratton on board as our local operational host and general support.
+
+2. https://kericonf.com/kericonf26/program/tracks-and-objectives/ 
+
+3. We’ll match the tracks in the rooms next week! (See the list of rooms)
+
+<img width="583" height="313" alt="Screenshot 2026-02-17 at 17 13 18" src="https://github.com/user-attachments/assets/6224864d-086f-4668-a1ba-2d634d0bd734" />
+
+
+4. https://kericonf.com/kericonf26/program/conference-days-schedule/
+
+Ned Smith, Sam’s brother, will be giving a talk. 
+
+5. Kent offered to join a few more presentations during the breakouts with the KERI Foundation devs.
+
+6. Four days of Early-Bird Rebate left!
+
+
 
 - Actionpoints last meeting https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Jan-20-2026: 
 
