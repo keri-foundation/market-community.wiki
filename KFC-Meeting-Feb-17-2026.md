@@ -2,6 +2,8 @@ The four-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT.
 _They alternate with the "Setup" meeting, which sets up the Found is held on Tuesdays at the same time in the intervening second week._
 
 Present:  {number of} community members
+<img width="324" height="764" alt="Screenshot 2026-02-17 at 17 04 56" src="https://github.com/user-attachments/assets/9c2aae0b-c3c6-44a8-b7cf-ae463da474ac" />
+
 
 Recording: 
 
