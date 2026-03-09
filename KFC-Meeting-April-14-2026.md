@@ -24,7 +24,7 @@ Why?
 - Encourage Contributions and Collaboration
 - Being transparent about “what didn’t work”
 
-## Today's presentation: KERI Auth, Ed Eykholt
+## Today's presentation: 
 
 ### Session: 
 **APPLICATION WANTED**
