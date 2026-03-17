@@ -26,11 +26,11 @@ Why?
 ## Today's presentation: KERI Auth, Ed Eykholt
 
 ### Session: 
-**KERI Auth browser identity wallet**
+**KERI Auth browser identity wallet DIGN **
 
 Speaker: Ed Eykholt
 
-Speaker's organisation: KERI Auth
+Speaker's organisation: DIGN - KERI Auth app
 
 #### The main topic of the session:
 This demo will show how organizational representatives can interact with a website to present a credential for authentication, sign transactions, and more. We'll discuss the KERI Auth architecture, security, usability, and next steps.
