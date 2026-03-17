@@ -3,9 +3,8 @@ _They alternate with the "Setup" meeting, which sets up the Found is held on Tue
 
 Present:  {number of} community members
 
-Recording: 
-
-Passcode: 
+Recording: https://us02web.zoom.us/rec/share/AUSlxzRocPUOx3-Sl8foY-1ZAvEaaIkONJb6WFk5C5eqNsteH_EHFkXeI-D0eK9W.6bHaXO06NLsGP6y9
+Passcode: VrAC*2pp
 
 ### Agenda
 - Actionpoints last meeting https://github.com/keri-foundation/market-community/wiki/KFC-Meeting-Feb-17-2026: 
