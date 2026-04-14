@@ -8,8 +8,14 @@ Recording:
 Passcode: 
 
 ### Agenda
-- Actionpoints last meeting https://github.com/keri-foundation/market-community/wiki/KFC-Meeting-March-17-2026: 
+- Host: Karla McKenna
 
+- Actionpoints last meeting https://github.com/keri-foundation/market-community/wiki/KFC-Meeting-March-17-2026 :
+{none}
+
+- 5-Minute presentations during the Dinner
+
+- Bring friends to the conference?
 The (alternating) KF Setup meeting Zoom time slot will be used to discuss topics and the organization of the in-person conference KERICONF26 in Lehi, Utah. The KERISuite Conference, held from April 21-23, has been conveniently scheduled alongside the SEDI conference and a week before IIW spring 2026.
 
 - Host: Karla McKenna
