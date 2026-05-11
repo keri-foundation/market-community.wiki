@@ -36,26 +36,33 @@ Could you provide a title and a description / take-away for your talk today? Jus
 
 Best,
 
-## Today's presentation: 
+## Today's presentation:  From protocol to practice, leveraging the vLEI
 
-### Session: 
-**APPLICATION WANTED**
+### Session: 50 minutes including Q&A 17hrs CET, 16hrs WET, 8 AM PT, and 9 AM MT. 
 
-Speaker: SPEAKER(S) WANTED
+Speaker: Esteban Garcia
 
-Speaker's organisation: 
+Speaker's organisation: Trustalys
 
 #### The main topic of the session:
-TBW
+
+vLEI is the most operationally mature application of KERI today, which makes it a useful place to ask what real adoption requires. Two PoCs, presented in sequence. 
+
+Part 1 walks through a Costa Rican bank account onboarding scenario and the integration challenges it surfaced. 
+
+Part 2 asks what it means for an AI agent to have a vLEI. 
 
 #### Importance
-TBW
+The examples are vLEI-shaped; the lessons are about KERI adoption.
 
 ### Bio of the speaker
-TBW
+
+#### Technical Consultant | Decentralized Identity
+
+IT professional with 16 years of diverse experience in product management, technical consulting, and data engineering. Currently focused on decentralized identity. Adaptable and technology-agnostic, excels in cross-functional collaboration and delivering innovative solutions for global clients.
 
 #### Photo
-TBW
+<img width="801" height="726" alt="image" src="https://github.com/user-attachments/assets/13c6aa92-06bd-469f-bac4-d1d1d6c7659b" />
 
 #### Some observations
 
