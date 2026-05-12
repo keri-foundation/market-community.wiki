@@ -3,9 +3,9 @@ _They alternate with the "Setup" meeting, which sets up the Found is held on Tue
 
 Present:  {number of} community members
 
-Recording: 
+Recording: https://us02web.zoom.us/rec/share/PQXPJiCmAl_QK8IfSy-_vJ2do1GhhRt9pXd4gqa_qG8GaSs40b2TBQcui_eAea18.Xcf9m4VOmt3DNOAl 
 
-Passcode: 
+Passcode: 8zW?ZEU$
 
 ### Agenda
 - Host: Karla McKenna
@@ -65,6 +65,9 @@ IT professional with 16 years of diverse experience in product management, techn
 <img width="801" height="726" alt="image" src="https://github.com/user-attachments/assets/13c6aa92-06bd-469f-bac4-d1d1d6c7659b" />
 
 #### Some observations
+
+With regard to Esteban's AI Agent part of the presentation, Sam mentioned this report: **OWASP-GenAI-Data-Security-Risks-and-Mitigations-2026-v1.0.pdf** (search the Internet, it'll pop up right away) - the whole Internet security field has recently changed dramatically.
+
 
 
 **If you have more observations that were interesting to you, feel free to amend this wiki page**
