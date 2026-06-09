@@ -33,9 +33,7 @@ Could you provide a title and a description / take-away for your talk today? Jus
 Best,
 
 
-
-## Today's presentation:  
-<img width="1280" height="720" alt="KFMCA - Proper application of verifiable credentials" src="https://github.com/user-attachments/assets/d9a1368d-a4db-4317-8c98-003786bb10ca" />
+## Today's presentation:  integration of KERI with DNS technologies - AIDs as the linkage layer between different namespace identifiers
 
 
 ### Session: 50 minutes including Q&A 17hrs CET, 16hrs WET, 8 AM PT, and 9 AM MT. 
