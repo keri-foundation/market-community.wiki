@@ -1,7 +1,7 @@
 The four-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT. 
 _They alternate with the "Setup" meeting, which sets up the Found is held on Tuesdays at the same time in the intervening second week._
 
-Present:  about fifteen community members
+Present:  
 
 Recording:  
 
