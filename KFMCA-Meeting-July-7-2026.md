@@ -42,10 +42,14 @@ Best,
 
 Speaker: Jim Lin
 
-Speaker's organization: {TBA}
+Speaker's organization: [www.aimichia.com](http://www.aimichia.com/)
 
-#### The main topic of the session: {TBA}
+#### The main topic of the session: 
+Jim would like to share a project called KAID.
 
+In this KAID project, I integrated KERI with DNS technologies by using DNS as a witness mechanism and by bridging more than 15 types of namespace identifiers into a unified AID framework. For example, a phone number can be resolved and redirected to a specific URL. The key concept is to use AIDs as the linkage layer between different namespace identifiers.
+
+In addition, the existence of AIDs enables identity verification for AI Agents, allowing third parties to verify who an AI Agent is representing through its activities. The system also supports four major identity-related standards and protocols: A2A, AP2, MCP, and AIMS.
 
 #### Importance
 {TBA}
