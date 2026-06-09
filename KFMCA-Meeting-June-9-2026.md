@@ -3,7 +3,8 @@ _They alternate with the "Setup" meeting, which sets up the Found is held on Tue
 
 Present:  {number of} community members
 
-Recording:  
+Recording:  https://us02web.zoom.us/rec/share/9nfzzjbVGCHFeuP8UbHWEpr23C0kiwvdefAKjn9EndLgJaUYgqaQFceglIPnLAQM.Xj7xGzeeUwjl6MpP 
+Passcode: v?J*uD*8
 
 ### Agenda
 - Host: Karla McKenna
@@ -55,7 +56,7 @@ The examples amplify the unique features of the KERISuite.
 https://keri.foundation/about/
 
 #### Some observations
-
+Sam will put the slides of his presentation on his usual github repo.
 
 **If you have more observations that were interesting to you, feel free to amend this wiki page**
 
