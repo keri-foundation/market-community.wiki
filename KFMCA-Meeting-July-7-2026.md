@@ -33,21 +33,17 @@ Could you provide a title and a description / take-away for your talk today? Jus
 Best,
 
 
-## Today's presentation:  integration of KERI with DNS technologies - AIDs as the linkage layer between different namespace identifiers
+## Today's presentation:  Why Did:webs stands out.
 
 
 ### Session: 50 minutes including Q&A 17hrs CET, 16hrs WET, 8 AM PT, and 9 AM MT. 
 
-Speaker: Jim Lin
+Speaker: Kent Bull
 
-Speaker's organization: [www.aimichia.com](http://www.aimichia.com/)
+Speaker's organization: GLEIF
 
 #### The main topic of the session: 
-Jim would like to share a project called KAID.
-
-In this KAID project, I integrated KERI with DNS technologies by using DNS as a witness mechanism and by bridging more than 15 types of namespace identifiers into a unified AID framework. For example, a phone number can be resolved and redirected to a specific URL. The key concept is to use AIDs as the linkage layer between different namespace identifiers.
-
-In addition, the existence of AIDs enables identity verification for AI Agents, allowing third parties to verify who an AI Agent is representing through its activities. The system also supports four major identity-related standards and protocols: A2A, AP2, MCP, and AIMS.
+Kent would like to share an update on did:webs since his first presentation in October 2025
 
 #### Importance
 {TBA}
