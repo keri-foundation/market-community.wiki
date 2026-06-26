@@ -54,7 +54,7 @@ Come, and experience did:webs, decentralized identity done right, built upon a k
 
 Spanning DID document derivation, authentic domain name binding, and multi-signature compatibility, this presentation uncovers the essence of what did:webs brings to the table and sets as a new standard for secure decentralized identifier methods.
 
-For those not familiar with DIDs and internet digital Identity, Kent will introduce the key concepts in the first 10 minutes and explain the technical / complicated elements in terms that are meaningful to the community (implementers, decision makers, users, regulators).
+**For those not familiar with DIDs and internet digital Identity**, Kent will introduce the key concepts in the first 10 minutes and explain the technical / complicated elements in terms that are meaningful to the community (implementers, decision makers, users, regulators).
 
 #### Importance
 Takeaways:
@@ -67,8 +67,6 @@ Takeaways:
 * How a did:webs DID document (did.json) is derived from a KERI event stream
 * How to use the Python reference implementation
 * How to use the Typescript secondary implementation
-
-
 
 ### Bio of the speaker
 {TBA}
