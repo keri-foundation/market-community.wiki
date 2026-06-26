@@ -57,12 +57,15 @@ Spanning DID document derivation, authentic domain name binding, and multi-signa
 **For those not familiar with DIDs and internet digital Identity**, Kent will introduce the key concepts in the first 10 minutes and explain the technical / complicated elements in terms that are meaningful to the community (implementers, decision makers, users, regulators).
 
 #### Importance
-Takeaways:
-* 1. The "Why" of did:webs being twofold, integration with non-KERI native infrastructure and as a web-based discovery mechanism for both KERI and non-KERI infrastructure.
-* What a did:webs DID looks like and what its parts are
-* Where the did:webs implementations are, Python and Typescript
+Takeaways for the community:
+* What is a DID, why is it necessary, who uses it, and when is it used.
 * When the did:webs spec was developed and when it will become a DIF Recommend DID method
-* How to use did:webs 
+* What a did:webs DID looks like and what its parts are
+* How to use did: webs 
+
+Developers can take away:
+* The "Why" of did:webs being twofold, integration with non-KERI native infrastructure and as a web-based discovery mechanism for both KERI and non-KERI infrastructure.
+* Where the did:webs implementations are, specifically Python and Typescript
 * How to use the keys behind a did:webs DID document to sign and verify non-KERI data.
 * How a did:webs DID document (did.json) is derived from a KERI event stream
 * How to use the Python reference implementation
