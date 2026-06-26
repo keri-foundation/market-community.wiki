@@ -42,11 +42,33 @@ Speaker: Kent Bull
 
 Speaker's organization: GLEIF
 
+#### Title: DID done right: did:webs
+
+Description:
+Come and experience did:webs, decentralized identity done right, built upon a key history,  anchored issuances, and a standard DID resolver now with two implementations in Python and Typescript. Spanning DID document derivation, authentic domain name binding, and multi-signature compatibility, this presentation uncovers the essence of what did:webs brings to the table and sets as a new standard for secure decentralized identifier methods.
+
 #### The main topic of the session: 
 Kent would like to share an update on did:webs since his first presentation in October 2025
 
+Come, and experience did:webs, decentralized identity done right, built upon a key history,  anchored issuances, and a standard DID resolver, now with two implementations in Python and Typescript. 
+
+Spanning DID document derivation, authentic domain name binding, and multi-signature compatibility, this presentation uncovers the essence of what did:webs brings to the table and sets as a new standard for secure decentralized identifier methods.
+
+For those not familiar with DIDs and internet digital Identity, Kent will introduce the key concepts in the first 10 minutes and explain the technical / complicated elements in terms that are meaningful to the community (implementers, decision makers, users, regulators).
+
 #### Importance
-{TBA}
+Takeaways:
+* 1. The "Why" of did:webs being twofold, integration with non-KERI native infrastructure and as a web-based discovery mechanism for both KERI and non-KERI infrastructure.
+* What a did:webs DID looks like and what its parts are
+* Where the did:webs implementations are, Python and Typescript
+* When the did:webs spec was developed and when it will become a DIF Recommend DID method
+* How to use did:webs 
+* How to use the keys behind a did:webs DID document to sign and verify non-KERI data.
+* How a did:webs DID document (did.json) is derived from a KERI event stream
+* How to use the Python reference implementation
+* How to use the Typescript secondary implementation
+
+
 
 ### Bio of the speaker
 {TBA}
