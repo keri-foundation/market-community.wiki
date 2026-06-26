@@ -72,7 +72,9 @@ Developers can take away:
 * How to use the Typescript secondary implementation
 
 ### Bio of the speaker
-{TBA}
+Kent Bull is The Identity Bull, a vLEI and KERI Evangelist, software developer with significant expertise in KERI, ACDC, CESR, and the current GLEIF and WebOfTrust codebase for the vLEI and KERI. As a husband and a father of two Kent enjoys playing piano duets with his wife and wrestling with his two adorable sons. Based in St. George, Utah, Kent enjoys the beautiful red rocks of the desert and the multiple national parks within driving distance, and the cleanest air Utah has to offer.
+
+Kent currently works for GLEIF as a software developer on the vLEI technical team. He is more than grateful and excited to see you on the journey to use KERI and the vLEI. Ask him any questions about either vLEI or KERI whether architectural, product based, or deeply technical.
 
 #### Some observations
 
