@@ -11,7 +11,30 @@ Recording:
 - Actionpoints last meeting https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-June-9-2026 :
 {none}
 
-- Report Henk: https://www.meetup.com/lfdt-netherlands/events/314921548/?eventOrigin=group_upcoming_events June 29 2026. A good start with 15 people present in Amsterdam.
+Report Henk: 
+
+- https://www.meetup.com/lfdt-netherlands/events/314921548/?eventOrigin=group_upcoming_events June 29 2026. A good start with 15 people present in Amsterdam.
+
+- https://keri.foundation/five-eyes/
+Establishing privacy on the web used to be a quest to try and hide.
+"With AI there's no hiding" Sam at minute 33.
+
+"So you're not going to stop the correlation. What you can stop is the exploitation of the correlation" - Sam at minute 33:40 How KERI hands out accountability to the correlator and gives recourse to the subject.
+
+Cybersecurity faces a narrowing trade space between KERI and a scary alternative
+"If you give up security for privacy, then you get neither."  - Sam at minute 35:20
+
+
+Best of both worlds - Sam at minute 46 - 46:27, explaining how KERI gives control back to the user, preserves best-possible privacy, and prevents an AI arms race.
+
+Referring to the response of the established digital identity systems community to the new AI realm:
+"Moving the deck shows on the Titanic" - Sam at minute 50
+
+Nothing is good enough but full KERI, you're either sufficiently secure or you're wiped out. - Sam at minute 50:50 - 51:22 about 'KERI-Light' or 'partial KERIs' appliers missing the point.
+
+
+The tight connection between Cybersecurity and Digital Identifiers:
+"All security systems are foundationally based on digital identity systems. If these are breakable, it'll end in catastrophe." - Sam 53:15
 
 Regular: We plan to have KERI-based projects regularly give updates on their activities and results.
 
