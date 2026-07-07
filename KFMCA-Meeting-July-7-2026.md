@@ -11,6 +11,8 @@ Recording:
 - Actionpoints last meeting https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-June-9-2026 :
 {none}
 
+- Report Henk: https://www.meetup.com/lfdt-netherlands/events/314921548/?eventOrigin=group_upcoming_events June 29 2026. A good start with 15 people present in Amsterdam.
+
 Regular: We plan to have KERI-based projects regularly give updates on their activities and results.
 
 > Hi XXXX,
