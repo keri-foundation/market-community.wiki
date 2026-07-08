@@ -1,9 +1,9 @@
 The four-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT. 
 _They alternate with the "Setup" meeting, which sets up the Found is held on Tuesdays at the same time in the intervening second week._
 
-Present:  
+Present:  Around 12 community members
 
-Recording:  
+Recording:  https://us02web.zoom.us/rec/share/5V3t8dAuvjVhsNc_FGL8HCvdM5MoI1W_ZOaJjXS7eCbG6fh2CglO9K7VWpGnO5mi.wEbuzoqw8RhEmPll
 
 ### Agenda
 - Host: Karla McKenna
@@ -60,6 +60,7 @@ Best,
 
 ## Today's presentation:  Why Did:webs stands out.
 
+Slides: https://docs.google.com/presentation/d/11M3yITkG2HBIn4RF82khiJT7BobiyTC-qlNdoPHEoGg/edit?usp=sharing
 
 ### Session: 50 minutes including Q&A 17hrs CET, 16hrs WET, 8 AM PT, and 9 AM MT. 
 
