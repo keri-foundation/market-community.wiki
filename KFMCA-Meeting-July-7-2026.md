@@ -3,7 +3,9 @@ _They alternate with the "Setup" meeting, which sets up the Found is held on Tue
 
 Present:  Around 12 community members
 
-Recording:  https://us02web.zoom.us/rec/share/5V3t8dAuvjVhsNc_FGL8HCvdM5MoI1W_ZOaJjXS7eCbG6fh2CglO9K7VWpGnO5mi.wEbuzoqw8RhEmPll
+Recording:  
+https://us02web.zoom.us/rec/share/KaRO16Us0gjR5eJWETLvtnWIp76BP8U0G4-J25u3wy7vHqEt1iil3w7VqH2Cwt6T.HmLSOzA8i3wspPCf?startTime=1783436458000
+Passcode: 1I$PPp$E
 
 ### Agenda
 - Host: Karla McKenna
