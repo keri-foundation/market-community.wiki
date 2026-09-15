@@ -9,8 +9,8 @@ Recording:
 ### Agenda
 - Host: Karla McKenna
 
-- Action points last meeting https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Juli-7-2026 :
-{none}
+- Action points last meeting https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-July-7-2026 :
+
 
 Report Henk: 
 
