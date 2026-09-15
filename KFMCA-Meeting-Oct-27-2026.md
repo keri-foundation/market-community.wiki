@@ -38,14 +38,14 @@ Could you provide a title and a description / take-away for your talk today? Jus
 Best,
 
 
-## Today's presentation:  Custos
-Extending the set of verifiable proofs into a governance domain; an extension of Dossiers.
+## Today's presentation:  {What message?} 
+{explain in a one-liner}
 
 Slides: {to be added}
 
 ### Session: 50 minutes including Q&A 17hrs CET, 16hrs WET, 8 AM PT, and 9 AM MT. 
 
-Speaker: Nicholas Rasz and Daniel Hardman
+Speaker(s): Glen Gore and Adam W. Larter
 
 Speaker's organization: { ? }
 
@@ -72,9 +72,4 @@ Developers can take away:
 
 - [ ] [schedule for spring and summer 2026](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Mar-25-2025)
 
-
-
-
-
-Glen Gore and Adam W. Larter
 
