@@ -64,7 +64,15 @@ Developers can take away:
 { } 
 
 ### Bio of the speaker(s)
-{ } 
+#### Daniel Hardman
+Daniel is the CTO and CISO at Provenant, a startup working on verifiable communications based on KERI and ACDCs. He is a co-inventor of DIDComm, a contributor to the W3C DID and VC specs, and is currently consulting on an eIDAS-centric citizen wallet initiative that uses SD-JWT and ISO mDL.
+
+He served on the Utah State Auditor’s Commission on Digital Privacy in 2020, and helped launch Hyperledger Aries, Hyperledger Indy, the Sovrin network, and the Trust Over IP Foundation. He is a member of GLEIF’s vLEI Technical Advisory Board and also spent significant time working on central bank digital currency initiatives.
+
+#### Nicholas Rasz
+I work at the intersection of fields in order to bring about new discoveries, bringing together resources from unique locations to create real-world value. While not an academic by training, I seek the highest level of thought possible in order to understand cardinal principles.
+
+As a partner @ Key State Capital, we invest in the verifiable, autonomic future.
 
 #### Some observations
 
