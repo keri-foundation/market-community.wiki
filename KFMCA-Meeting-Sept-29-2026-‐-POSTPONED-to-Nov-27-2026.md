@@ -1,0 +1,1 @@
+Hope to see you at https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Oct-27-2026
