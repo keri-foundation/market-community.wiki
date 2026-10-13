@@ -49,9 +49,9 @@ Speaker(s): Glen Gore and Adam W. Larter
 
 Speaker's organization: { ? }
 
-#### Title: Custos: Extending the set of verifiable proofs into a governance domain
+#### Title: A full implementation/deployment stack KERI stack for ?
 
-Description: A protocol discussion an extension of Dossiers.
+Description: 
 
 #### The main topic of the session: 
 {what you share and why. Look for inspiration to the former KFMCA Zoom presentations}
