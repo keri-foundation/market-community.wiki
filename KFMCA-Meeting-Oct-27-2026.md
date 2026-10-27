@@ -1,9 +1,9 @@
 The four-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT. 
 _They alternate with the "Setup" meeting, which sets up the Found is held on Tuesdays at the same time in the intervening second week._
 
-Present:  Around 12 community members
+Present:  This meeting was unfortunately canceled due to the unavailability of the planned speakers.
 
-Recording:  
+Recording:  N.A.
 
 
 ### Agenda
@@ -38,20 +38,18 @@ Could you provide a title and a description / take-away for your talk today? Jus
 Best,
 
 
-## Today's presentation:  Custos
-Extending the set of verifiable proofs into a governance domain; an extension of Dossiers.
-
+## Today's presentation:  CANCELED
 Slides: {to be added}
 
 ### Session: 50 minutes including Q&A 17hrs CET, 16hrs WET, 8 AM PT, and 9 AM MT. 
 
-Speaker: Nicholas Rasz and Daniel Hardman
+Speaker: 
 
 Speaker's organization: { ? }
 
-#### Title: Custos: Extending the set of verifiable proofs into a governance domain
+#### Title: 
 
-Description: A protocol discussion an extension of Dossiers.
+Description: 
 
 #### The main topic of the session: 
 {what you share and why. Look for inspiration to the former KFMCA Zoom presentations}
@@ -64,15 +62,7 @@ Developers can take away:
 { } 
 
 ### Bio of the speaker(s)
-#### Daniel Hardman
-Daniel is the CTO and CISO at Provenant, a startup working on verifiable communications based on KERI and ACDCs. He is a co-inventor of DIDComm, a contributor to the W3C DID and VC specs, and is currently consulting on an eIDAS-centric citizen wallet initiative that uses SD-JWT and ISO mDL.
 
-He served on the Utah State Auditor’s Commission on Digital Privacy in 2020, and helped launch Hyperledger Aries, Hyperledger Indy, the Sovrin network, and the Trust Over IP Foundation. He is a member of GLEIF’s vLEI Technical Advisory Board and also spent significant time working on central bank digital currency initiatives.
-
-#### Nicholas Rasz
-I work at the intersection of fields in order to bring about new discoveries, bringing together resources from unique locations to create real-world value. While not an academic by training, I seek the highest level of thought possible in order to understand cardinal principles.
-
-As a partner @ Key State Capital, we invest in the verifiable, autonomic future.
 
 #### Some observations
 
