@@ -54,7 +54,7 @@ Speaker(s): Carly Huitema
 
 Speaker's organization: { ? }
 
-#### Title: A full implementation/deployment stack KERI stack for ?
+#### Title: SAID-based URNs ?
 
 Description: 
 
