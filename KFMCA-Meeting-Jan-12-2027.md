@@ -1,1 +1,80 @@
 XXXX
+
+
+
+RRRRRR
+The four-weekly meetings are on Tuesdays at 17hrs CET, 8 AM PT, and 9 AM MT. 
+_They alternate with the "Setup" meeting, which sets up the Found is held on Tuesdays at the same time in the intervening second week._
+
+Present:  Around 12 community members
+
+Recording:  
+
+
+### Agenda
+- Host: Karla McKenna
+
+- Action points last meeting https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Nov-24-2026 :
+
+
+Report Henk: 
+
+
+### KERI-based projects in the spotlights
+Regular: We plan to have KERI-based projects regularly give updates on their activities and results.
+
+> Hi XXXX,
+
+> Thank you for offering a presentation of a KERI-based project 
+
+> Please focus on real activities and results.
+
+> Why?
+
+- Showcase Real-World Applications
+- Feedback Loops & Community Validation
+- Bridge with Ecosystem Trends - OpenID, DIDComm, EUDI Wallets, eIDAS 2.0, or ZKPs
+- Encourage Contributions and Collaboration
+- Being transparent about “what didn’t work” or “doesn’t work yet”
+
+
+Could you provide a title and a description / take-away for your talk today? Just think of why somebody would listen to the presentation, what’s in it for them.'
+
+Best,
+
+
+## Today's presentation:  {What message?} 
+{explain in a one-liner}
+
+Slides: {to be added}
+
+### Session: 50 minutes including Q&A 17hrs CET, 16hrs WET, 8 AM PT, and 9 AM MT. 
+
+Speaker(s): Carly Huitema
+
+Speaker's organization: { ? }
+
+#### Title: A full implementation/deployment stack KERI stack for ?
+
+Description: 
+
+#### The main topic of the session: 
+{what you share and why. Look for inspiration to the former KFMCA Zoom presentations}
+
+#### Importance
+Takeaways for the community:
+{ } 
+
+Developers can take away:
+{ } 
+
+### Bio of the speaker(s)
+{ } 
+
+#### Some observations
+
+**If you have more observations that were interesting to you, feel free to amend this wiki page**
+
+- [ ] [schedule for 2027 and onwards ](https://github.com/keri-foundation/market-community/wiki/KFMCA-Meeting-Mar-25-2025)
+
+
