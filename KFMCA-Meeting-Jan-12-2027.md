@@ -41,11 +41,11 @@ Best,
 ## Today's presentation:  {What message?} 
 Self-Addressing Identifiers in Research Infrastructure
 
-## Slides: {to be added}
+### Slides: {to be added}
 
-## Session: 50 minutes including Q&A 17hrs CET, 16hrs WET, 8 AM PT, and 9 AM MT.
+#### Session: 50 minutes including Q&A 17hrs CET, 16hrs WET, 8 AM PT, and 9 AM MT.
 
-## vSpeaker(s): Carly Huitema
+### Speaker(s): Carly Huitema
 
 Speaker's organization: University of Guelph, Agri-food Data Canada
 
