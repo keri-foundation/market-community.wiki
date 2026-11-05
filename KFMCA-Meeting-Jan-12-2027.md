@@ -39,32 +39,31 @@ Best,
 
 
 ## Today's presentation:  {What message?} 
-{explain in a one-liner}
+Self-Addressing Identifiers in Research Infrastructure
 
-Slides: {to be added}
+## Slides: {to be added}
 
-### Session: 50 minutes including Q&A 17hrs CET, 16hrs WET, 8 AM PT, and 9 AM MT. 
+## Session: 50 minutes including Q&A 17hrs CET, 16hrs WET, 8 AM PT, and 9 AM MT.
 
-Speaker(s): Carly Huitema
+## vSpeaker(s): Carly Huitema
 
-Speaker's organization: { ? }
+Speaker's organization: University of Guelph, Agri-food Data Canada
 
-#### Title: SAID-based URNs ?
+Title: Why Self-Addressing Identifiers Matter and How You Can Use Them
 
-Description: 
+Description:
 
-#### The main topic of the session: 
-{what you share and why. Look for inspiration to the former KFMCA Zoom presentations}
+### The main topic of the session:
+This session explores how Self-Addressing Identifiers (SAIDs), a foundational technology from the KERI ecosystem, are being adopted within research infrastructure. Using examples from Agri-Food Data Canada, it demonstrates how SAIDs provide verifiable integrity for metadata, schemas, and digital research assets.
 
-#### Importance
-Takeaways for the community:
-{ } 
+### Importance:
+SAIDs are finding practical adoption beyond digital identity. This presentation shares how Agri-Food Data Canada is integrating SAIDs into research metadata infrastructure, including schema management and the use of the new urn:said namespace. Attendees will see a real-world example of how KERI-derived technology is enabling trustworthy, interoperable research data systems.
 
-Developers can take away:
-{ } 
+### Takeaways for the community: KERI SAIDs are useful as independent identifiers beyond the KERI community.
+Developers can take away: It is easy to incorporate SAIDs into workflows with the SAIDify package.
 
 ### Bio of the speaker(s)
-{ } 
+Carly Huitema is a leader in research data infrastructure at Agri-Food Data Canada and Co-Chair of the Steering Committee at the Trust over IP Foundation. Her work explores how decentralized technologies, including KERI and SAIDs, can strengthen trust, provenance, and interoperability in research ecosystems.
 
 #### Some observations
 
