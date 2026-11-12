@@ -45,7 +45,7 @@ Slides: {to be added}
 
 ### Session: 50 minutes including Q&A 17hrs CET, 16hrs WET, 8 AM PT, and 9 AM MT. 
 
-Speaker(s): Glen Gore and Adam W. Larter
+Speaker(s): {?}
 
 Speaker's organization: { ? }
 
