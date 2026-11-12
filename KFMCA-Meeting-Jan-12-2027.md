@@ -65,6 +65,9 @@ Developers can take away: It is easy to incorporate SAIDs into workflows with th
 ### Bio of the speaker(s)
 Carly Huitema is a leader in research data infrastructure at Agri-Food Data Canada and Co-Chair of the Steering Committee at the Trust over IP Foundation. Her work explores how decentralized technologies, including KERI and SAIDs, can strengthen trust, provenance, and interoperability in research ecosystems.
 
+### Photo for marketing
+{Pls upload photo}
+
 #### Some observations
 
 **If you have more observations that were interesting to you, feel free to amend this wiki page**
