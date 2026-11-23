@@ -50,17 +50,23 @@ Title: Veridian's smart card recovery and OpenID Connect login with KERI
 Demo 1, by Jaime: Smart cards replace the seed phrase. The user can move the wallet to a new phone with one card.
 Demo 2, by Roberto: KERI credentials used to log in to websites with OpenID Connect.
 
-### Main topic: Two ways to make KERI easier to use, one for keeping and recovering a wallet, and one for logging in to existing websites.
+### Main topic: 
+Two ways to make KERI easier to use, one for keeping and recovering a wallet, and one for logging in to existing websites.
 
-### Importance: Seed phrases are hard for normal users, and websites already use OpenID Connect. Both demos help bring KERI to normal users and existing systems.
+### Importance: 
+Seed phrases are hard for normal users, and websites already use OpenID Connect. Both demos help bring KERI to normal users and existing systems.
 
-### Takeaways for the community: KERI can remove seed phrases, and KERI credentials can work with OpenID Connect.
+### Takeaways for the community: 
+KERI can remove seed phrases, and KERI credentials can work with OpenID Connect.
 
-### Developers can take away: Two working KERI implementations that run today.
+### Developers can take away: 
+Two working KERI implementations that run today.
 
-Bio Jaime: Innovation Engineer at Veridian.
+#### Bio Jaime: 
+Innovation Engineer at Veridian.
 
-Bio Roberto: Lead DevOps Advocate at Veridian.
+#### Bio Roberto: 
+Lead DevOps Advocate at Veridian.
 
 #### Some observations
 
