@@ -38,33 +38,29 @@ Could you provide a title and a description / take-away for your talk today? Jus
 Best,
 
 
-## Today's presentation:  {What message?} 
-{explain in a one-liner}
+## Today's presentation: Two KERI demos from Veridian, smart card recovery and OpenID Connect login.
 
-Slides: {to be added}
+### Speakers: Jaime Caso and Roberto Morano
 
-### Session: 50 minutes including Q&A 17hrs CET, 16hrs WET, 8 AM PT, and 9 AM MT. 
+### Organization: Veridian
 
-Speaker(s): {?}
+Title: Veridian's smart card recovery and OpenID Connect login with KERI
 
-Speaker's organization: { ? }
+### Description:
+Demo 1, by Jaime: Smart cards replace the seed phrase. The user can move the wallet to a new phone with one card.
+Demo 2, by Roberto: KERI credentials used to log in to websites with OpenID Connect.
 
-#### Title: A full implementation/deployment stack KERI stack for ?
+### Main topic: Two ways to make KERI easier to use, one for keeping and recovering a wallet, and one for logging in to existing websites.
 
-Description: 
+### Importance: Seed phrases are hard for normal users, and websites already use OpenID Connect. Both demos help bring KERI to normal users and existing systems.
 
-#### The main topic of the session: 
-{what you share and why. Look for inspiration to the former KFMCA Zoom presentations}
+### Takeaways for the community: KERI can remove seed phrases, and KERI credentials can work with OpenID Connect.
 
-#### Importance
-Takeaways for the community:
-{ } 
+### Developers can take away: Two working KERI implementations that run today.
 
-Developers can take away:
-{ } 
+Bio Jaime: Innovation Engineer at Veridian.
 
-### Bio of the speaker(s)
-{ } 
+Bio Roberto: Lead DevOps Advocate at Veridian.
 
 #### Some observations
 
