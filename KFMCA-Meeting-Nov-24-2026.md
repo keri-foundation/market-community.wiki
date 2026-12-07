@@ -3,7 +3,7 @@ _They alternate with the "Setup" meeting, which sets up the Found is held on Tue
 
 Present:  Around 12 community members
 
-Recording:  
+Recording:  https://keri.foundation/v/sessions/2026/nov/#keri-acdcs-as-openid-connect-roberto-c-morano&land=card
 
 
 ### Agenda
